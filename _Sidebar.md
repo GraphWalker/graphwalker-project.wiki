@@ -3,7 +3,7 @@
   * [[Creating a model|How-to-create-a-model]]
   * [[Test path generation|Test-path-generation]]
   * [[Test execution|Test-execution]]
-* Documents
+* Docs
   * [[Generators and stop conditions|Generators-and-stop-conditions]]
   * [[Command line tool|Command-Line-Tool]]
     * [[offline|Offline]]
