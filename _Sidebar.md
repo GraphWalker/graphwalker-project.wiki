@@ -1,5 +1,6 @@
 * [[Home|Home]]
   * [[Features|Features-of-GraphWalker]]
+  * [[Creating a model|How-to-create-a-model]]
 * [[Download|Download]]
 * [[Command line tool|Command-Line-Tool]]
   * [[offline|Offline]]
