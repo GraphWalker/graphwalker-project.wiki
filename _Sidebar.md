@@ -9,3 +9,5 @@
 ](https://github.com/GraphWalker/graphwalker-project/wiki/Validating-model)
   * [Validating models in test folder
 ](https://github.com/GraphWalker/graphwalker-project/wiki/Validating-models-in-test-folder)
+  * [Monitor model files for changes
+](https://github.com/GraphWalker/graphwalker-project/wiki/Monitor-for-model-changes)
