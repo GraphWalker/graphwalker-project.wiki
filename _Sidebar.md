@@ -2,6 +2,7 @@
 * [[Download|Download]]
 * [[Command line tool|Command-Line-Tool]]
   * [[offline|Offline]]
+  * [[online|Online]]
 * [[Maven|Maven]]
   * [[Generate sources|Maven---generate-sources]]
   * [[Generate sources for tests|Maven---generate-sources-for-tests]]
