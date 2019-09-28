@@ -15,8 +15,8 @@ Default is true.
 
 Generate python source code for the Login.graphml model,
 
-```
-java -jar graphwalker-3.4.2-jar source -i Login.graphml python.template
+```console
+java -jar graphwalker-4.0.0-SNAPSHOT-jar source -i Login.graphml python.template
 ```
 
 * [Login.graphml](https://raw.githubusercontent.com/GraphWalker/graphwalker-project/b604d282087db9776ebf9c4887a1224dcb642567/graphwalker-cli/src/test/resources/graphml/shared_state/Login.graphml)
@@ -30,11 +30,11 @@ source generation.
 
 * The **HEADER** section. It will only be replaced once.<br>
 
-``` {% raw %}
+```
 HEADER<{{
 Any code  or comments you would like to be first in your source code.
 }}>HEADER
-{% endraw %} ```
+```
 
 * All code between the **HEADER** and the **FOOTER** sections are repeated with the same number
   of unique methods in the model.  The parameter used here is the **LABEL**.
@@ -46,17 +46,17 @@ Any code  or comments you would like to be first in your source code.
 
 * The **FOOTER** section. It will only be replaced once.<br>
 
-``` {% raw %}
+```
 FOOTER<{{
 Any code  or comments you need at the end of your source code.
 }}>FOOTER
-{% endraw %} ```
+```
 
 ## Example of templates
 
 A python template
 
-``` {% raw %} python
+```python
 HEADER<{{
 import requests,json
 ##
@@ -84,12 +84,12 @@ while requests.get(gw_url+'/hasNext').json()['hasNext'] == 'true' :
     if step != '' :
         eval( step + "()" )
 }}>FOOTER
-{% endraw %} ```
+```
 
 
 A perl template
 
-``` {% raw %} perl
+```perl
 HEADER<{{
 use strict;
 use warnings;
@@ -128,4 +128,4 @@ sub {LABEL}()
 FOOTER<{{
 #End of generated source code
 }}>FOOTER
-{% endraw %} ```
+```
