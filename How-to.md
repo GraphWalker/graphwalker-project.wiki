@@ -1,2 +1,8 @@
 This page contains links to a collection of how to achieve some frequently asked tasks using GraphWalker.
 
+* [[Create a project from scratch|Create-a-GraphWalker-project-by-hand]]<br>
+This will show how to create a boilerplate GraphWalker project by hand.
+
+* [[Create a boilerplate project using maven|Create-boilerplate-project-using-maven]]<br>
+This will show how to create a boilerplate GraphWalker project using the maven archetype.
+
