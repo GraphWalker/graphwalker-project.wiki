@@ -1,4 +1,5 @@
 * [[Home|Home]]
+  * [[Features|Features-of-GraphWalker]]
 * [[Download|Download]]
 * [[Command line tool|Command-Line-Tool]]
   * [[offline|Offline]]
