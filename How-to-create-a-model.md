@@ -46,7 +46,7 @@ The complete model could look something like this:
 ### Verifying the correctness of the model
 
 Before venturing into the coding part, we need to verify whether the model is correct, according to the GraphWalker syntax rules.  
-[See GraphWalker modeling syntax](/yed_model_syntax)
+[[See GraphWalker modeling syntax|Creating-a-model-using-yEd]]
 
 Download the model above by right-clicking on it and select "Save link as...". Save it as Login.graphml.  
 You can open this model in the [yEd tool](https://www.yworks.com/downloads#yEd)
