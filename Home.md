@@ -22,7 +22,7 @@ Have a look at what features [GraphWalker offers](/features/).
 
 ## How to get it
 
-Either [download the standalone jar file](/download/), or include GraphWalker in your Java project. 
+Either [[download the standalone jar file|download]], or include GraphWalker in your Java project. 
 Use the latest version **4.0.0-SNAPSHOT**.
 
 In your Maven project, add this to your pom.xml file:
@@ -35,38 +35,4 @@ In your Maven project, add this to your pom.xml file:
 </dependency>
 ```
 
-Also, add this to the pom.xml file:
-
-```xml
-<repositories> 
-    <repository> 
-        <releases> 
-            <enabled>false</enabled> 
-            <updatePolicy>always</updatePolicy> 
-            <checksumPolicy>warn</checksumPolicy> 
-        </releases> 
-        <snapshots> 
-            <enabled>true</enabled> 
-            <updatePolicy>never</updatePolicy> 
-            <checksumPolicy>fail</checksumPolicy> 
-        </snapshots> 
-        <id>sonatype-nexus-snapshots</id> 
-        <name>Sonatype Nexus Snapshots</name> 
-        <url>https://oss.sonatype.org/content/repositories/snapshots</url> 
-        <layout>default</layout> 
-    </repository> 
-</repositories> 
-<pluginRepositories> 
-    <pluginRepository> 
-        <id>sonatype-nexus-snapshots</id> 
-        <name>Sonatype Nexus Snapshots</name> 
-        <url>https://oss.sonatype.org/content/repositories/snapshots</url> 
-        <releases> 
-            <enabled>false</enabled> 
-        </releases> 
-        <snapshots> 
-            <enabled>true</enabled> 
-        </snapshots> 
-    </pluginRepository> 
-</pluginRepositories>
-```
+See more in [[Include Graphwalker in your maven project|Maven]]
