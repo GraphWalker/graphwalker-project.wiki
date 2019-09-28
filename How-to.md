@@ -8,3 +8,5 @@ This will show how to create a boilerplate GraphWalker project using the maven a
 
 * [[How to use GraphWalker java annotations|GraphWalker-java-annotations]]
 
+* [[Creating a minimal working example when asking for help|Creating-a-minimal-working-example-to-get-help]]
+
