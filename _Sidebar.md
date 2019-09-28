@@ -7,3 +7,5 @@
 ](https://github.com/GraphWalker/graphwalker-project/wiki/Run-graphwalker-tests)
   * [Validating models
 ](https://github.com/GraphWalker/graphwalker-project/wiki/Validating-model)
+  * [Validating models in test folder
+](https://github.com/GraphWalker/graphwalker-project/wiki/Validating-models-in-test-folder)
