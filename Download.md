@@ -1,4 +1,4 @@
-# Download standalone jars
+# Standalone jars
 
 ## Command line tool - CLI
 
@@ -18,3 +18,7 @@ java -jar graphwalker-studio-4.0.0-SNAPSHOT.jar
 ```
 
 Open a browser and use url `http://localhost:9090`
+
+# Source code
+
+The source code is here: https://github.com/GraphWalker/graphwalker-project
