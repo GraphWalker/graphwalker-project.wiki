@@ -5,3 +5,5 @@
   * [Generate sources for tests](https://github.com/GraphWalker/graphwalker-project/wiki/Maven---generate-sources-for-tests)
   * [Run graphwalker tests
 ](https://github.com/GraphWalker/graphwalker-project/wiki/Run-graphwalker-tests)
+  * [Validating models
+](https://github.com/GraphWalker/graphwalker-project/wiki/Validating-model)
