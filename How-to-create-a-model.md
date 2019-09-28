@@ -103,4 +103,4 @@ e_StartClient
 v_Browse
 ```
 
-A test sequence is generated. This is an offline generated test. No errors or other warning messages were generated, which means that the model is correct. And now we can go to the [test selection step](/Tests_selection). 
+A test sequence is generated. This is an offline generated test. No errors or other warning messages were generated, which means that the model is correct.
