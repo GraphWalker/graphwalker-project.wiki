@@ -1,7 +1,7 @@
 * [[Home|Home]]
 * [[Download|Download]]
 * [[Maven|Maven]]
-  * [[Generate sources|/Maven---generate-sources]]
+  * [[Generate sources|Maven---generate-sources]]
   * [[Generate sources for tests|Maven---generate-sources-for-tests]]
   * [[Run graphwalker tests|Run-graphwalker-tests]]
   * [[Validating models|Validating-model]]
