@@ -18,7 +18,7 @@ Given a model and a generator rule, GraphWalker by mathematical algorithms gener
 Then this path would be provided to the tool of your choice to execute the test.  
 In other words, GraphWalker is a test generation tool.  
 
-Have a look at what features [GraphWalker offers](/features/).
+Have a look at what features [[GraphWalker offers|Features-of-GraphWalker]].
 
 ## Download it
 
