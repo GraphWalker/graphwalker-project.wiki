@@ -5,7 +5,7 @@
 [Latest (stable) - 4.0.0-SNAPSHOT](https://github.com/GraphWalker/graphwalker-project/releases/download/LATEST-BUILDS/graphwalker-cli-4.0.0-SNAPSHOT.jar)
 
 Download and run:
-```shell
+```console
 java -jar graphwalker-cli-4.0.0-SNAPSHOT.jar
 ```
 
@@ -13,7 +13,7 @@ java -jar graphwalker-cli-4.0.0-SNAPSHOT.jar
 [Latest Studio (under development) - 4.0.0-SNAPSHOT](https://github.com/GraphWalker/graphwalker-project/releases/download/LATEST-BUILDS/graphwalker-studio-4.0.0-SNAPSHOT.jar)
 
 Download and run:
-```shell
+```console
 java -jar graphwalker-studio-4.0.0-SNAPSHOT.jar
 ```
 
