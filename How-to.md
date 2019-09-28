@@ -6,3 +6,5 @@ This will show how to create a boilerplate GraphWalker project by hand.
 * [[Create a boilerplate project using maven|Create-boilerplate-project-using-maven]]<br>
 This will show how to create a boilerplate GraphWalker project using the maven archetype.
 
+* [[How to use GraphWalker java annotations|GraphWalker-java-annotations]]
+
