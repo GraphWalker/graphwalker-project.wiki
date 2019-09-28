@@ -43,5 +43,10 @@
 * Examples
   * [[PetClinic|PetClinic]]
   * [[Amazon Shopping Cart|Amazon-Shopping-Cart]]
-  * [[C# example testing PetClinic using REST|C#-example-testing-PetClinic-using-REST]]
+  * [[C# and PetClinic using REST|C#-example-testing-PetClinic-using-REST]]
+  * [[C# REST|C#-REST-example]]
+  * [[C# Websocket|C#-Websocket-Example]]
+  * [[Appium|Appium]]
+  * [[Dependency Edge Coverage|Dependency-Edge-Coverage-example]]
+  * [[Docker|Docker-example]]
 * [[Download|Download]]
