@@ -1,5 +1,6 @@
 * [[Home|Home]]
 * [[Download|Download]]
+* [[Command line tool|Command-Line-Tool]]
 * [[Maven|Maven]]
   * [[Generate sources|Maven---generate-sources]]
   * [[Generate sources for tests|Maven---generate-sources-for-tests]]
