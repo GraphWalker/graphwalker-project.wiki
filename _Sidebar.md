@@ -40,4 +40,8 @@
     * [[edge|JSON-file-format:-edge]]
     * [[vertex|JSON-file-format:-vertex]]
     * [[action|JSON-file-format:-action]]
+* Examples
+  * [[PetClinic|PetClinic]]
+  * [[Amazon Shopping Cart|Amazon-Shopping-Cart]]
+  * [[C# example testing PetClinic using REST|C%23-example-testing-PetClinic-using-REST]]
 * [[Download|Download]]
