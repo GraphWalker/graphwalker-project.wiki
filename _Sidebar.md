@@ -4,7 +4,7 @@
   * [[Test path generation|Test-path-generation]]
   * [[Test execution|Test-execution]]
 * Documents
-  * [[Test execution|Test-execution]]
+  * [[Generators and stop conditions|Generators-and-stop-conditions]]
   * [[Command line tool|Command-Line-Tool]]
     * [[offline|Offline]]
     * [[online|Online]]
