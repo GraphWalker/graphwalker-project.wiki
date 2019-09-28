@@ -2,6 +2,7 @@
   * [[Features|Features-of-GraphWalker]]
   * [[Creating a model|How-to-create-a-model]]
   * [[Test path generation|Test-path-generation]]
+  * [[Test execution|Test-execution]]
 * [[Download|Download]]
 * [[Command line tool|Command-Line-Tool]]
   * [[offline|Offline]]
