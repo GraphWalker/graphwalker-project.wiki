@@ -20,7 +20,7 @@ In other words, GraphWalker is a test generation tool.
 
 Have a look at what features [GraphWalker offers](/features/).
 
-## How to get it
+## Download it
 
 Either [[download the standalone jar file|download]], or include GraphWalker in your Java project. 
 Use the latest version **4.0.0-SNAPSHOT**.
