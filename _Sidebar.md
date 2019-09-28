@@ -3,6 +3,7 @@
   * [[Creating a model|How-to-create-a-model]]
   * [[Test path generation|Test-path-generation]]
   * [[Test execution|Test-execution]]
+* [[How to|How-to]]
 * [[Download|Download]]
 * [[Command line tool|Command-Line-Tool]]
   * [[offline|Offline]]
