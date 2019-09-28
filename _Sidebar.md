@@ -43,5 +43,5 @@
 * Examples
   * [[PetClinic|PetClinic]]
   * [[Amazon Shopping Cart|Amazon-Shopping-Cart]]
-  * [[C# example testing PetClinic using REST|C%23-example-testing-PetClinic-using-REST]]
+  * [[C# example testing PetClinic using REST|C#-example-testing-PetClinic-using-REST]]
 * [[Download|Download]]
