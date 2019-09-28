@@ -10,3 +10,5 @@ This will show how to create a boilerplate GraphWalker project using the maven a
 
 * [[Creating a minimal working example when asking for help|Creating-a-minimal-working-example-to-get-help]]
 
+* [[How to use data in GraphWalker|Test-data-and-GraphWalker]]
+
