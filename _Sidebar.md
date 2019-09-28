@@ -2,3 +2,4 @@
 * [Download](https://github.com/GraphWalker/graphwalker-project/wiki/Download)
 * [Maven](https://github.com/GraphWalker/graphwalker-project/wiki/Maven)
   * [Generate sources](https://github.com/GraphWalker/graphwalker-project/wiki/Maven---generate-sources)
+  * [Generate sources for tests](https://github.com/GraphWalker/graphwalker-project/wiki/Maven---generate-sources-for-tests)
