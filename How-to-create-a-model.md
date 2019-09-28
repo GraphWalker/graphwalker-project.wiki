@@ -51,7 +51,7 @@ Before venturing into the coding part, we need to verify whether the model is co
 Download the model above by right-clicking on it and select "Save link as...". Save it as Login.graphml.  
 You can open this model in the [yEd tool](https://www.yworks.com/downloads#yEd)
 
-To verify the model, we use the [GraphWalker CLI](/download):
+To verify the model:
 
 ```console
 $> java -jar graphwalker-cli-4.0.0-SNAPHOT.jar offline -m Login.graphml "random(edge_coverage(100))"
