@@ -18,6 +18,6 @@ If everything went ok, you should expect to see this:
 
 * To create a new model, click on the '+' on the left sidebar..
 * To add a new vertex on the layout area, press keyboard key `v` and the left mouse button.
-* To connect 2 vertices with and edge, press keyboard key `e`, click and hold with left mouse button on the first vertex, drag the mouse cursor to the second vertex, and release the mouse button.
+* To connect 2 vertices with an edge, press keyboard key `e`, click and hold with left mouse button on the first vertex, drag the mouse cursor to the second vertex, and release the mouse button.
 
 ![](https://raw.githubusercontent.com/GraphWalker/graphwalker.github.io/master/images/gw-studio-create-model.gif)
