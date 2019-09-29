@@ -12,3 +12,6 @@ Then, in a browser go to [http://localhost:9090/studio.html](http://localhost:90
 
 If everything went ok, you should expect to see this:
 
+![GraphWalker Studio Greeting](https://raw.githubusercontent.com/GraphWalker/graphwalker.github.io/master/images/GraphWalker_greeting_page.png)
+
+## Create a model
