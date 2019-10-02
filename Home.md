@@ -22,7 +22,7 @@ Have a look at what features [[GraphWalker offers|Features-of-GraphWalker]].
 
 ## Download it
 
-Either [[download the standalone jar file|download]], or include GraphWalker in your Java project. 
+Either [download the standalone jar file](http://graphwalker.github.io#download), or include GraphWalker in your Java project. 
 Use the latest version **4.0.0**.
 
 In your Maven project, add this to your pom.xml file:
