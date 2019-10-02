@@ -4,7 +4,7 @@ This will show how to create a boilerplate GraphWalker project using the maven a
 From the command line, run:
 
 ```console
-mvn archetype:generate -B -DarchetypeGroupId=org.graphwalker -DarchetypeArtifactId=graphwalker-maven-archetype -DgroupId=com.company -DartifactId=myProject
+mvn archetype:generate -B -DarchetypeGroupId=org.graphwalker -DarchetypeArtifactId=graphwalker-maven-archetype -DgroupId=com.company -DartifactId=myProject -DarchetypeVersion=4.0.0
 ```
 
 Move into the myProject folder, and test the project:
