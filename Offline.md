@@ -5,7 +5,7 @@ Offline means generating a test sequence once that can later be run automaticall
 The syntax is:
 
 ```console
-java -jar graphwalker-cli-4.0.0-SNAPSHOT.jar GLOBAL_OPTIONS offline OPTIONS -m <model-file> "GENERATOR(STOP_CONDITION)"
+java -jar graphwalker-cli-4.0.0.jar GLOBAL_OPTIONS offline OPTIONS -m <model-file> "GENERATOR(STOP_CONDITION)"
 ```
 
 Please note that the `"GENERATOR(STOP_CONDITION)"` should be enclosed within double-quotes.
@@ -35,7 +35,7 @@ Default is true.
 
 **Example:**<br>
 ```console
-java -jar graphwalker-cli-4.0.0-SNAPSHOT.jar offline -m model.graphml "random(edge_coverage(100))"
+java -jar graphwalker-cli-4.0.0.jar offline -m model.graphml "random(edge_coverage(100))"
 ```
 
 The above should be read: Use the model ***model.graphml***, generate a path using the random path generator,
@@ -46,7 +46,7 @@ stop when the edge coverage is 100%.
 Using an offline sequence in a test, where the model is from the [introduction](/introduction) page.
 
 ```console
-java -jar graphwalker-cli-4.0.0-SNAPSHOT.jar offline -m Login.graphml "a_star(reached_vertex(v_Browse))"
+java -jar graphwalker-cli-4.0.0.jar offline -m Login.graphml "a_star(reached_vertex(v_Browse))"
 {"currentElementName":"e_Init"}
 {"currentElementName":"v_ClientNotRunning"}
 {"currentElementName":"e_StartClient"}
@@ -59,7 +59,7 @@ To get the element names only, run:<br>
 _The jq program is from here: [https://stedolan.github.io/jq/](https://stedolan.github.io/jq/)_ 
 
 ```console
-java -jar graphwalker-cli-4.0.0-SNAPSHOT.jar offline -m Login.graphml "a_star(reached_vertex(v_Browse)) | jq -r '.currentElementName'"
+java -jar graphwalker-cli-4.0.0.jar offline -m Login.graphml "a_star(reached_vertex(v_Browse)) | jq -r '.currentElementName'"
 e_Init
 v_ClientNotRunning
 e_StartClient

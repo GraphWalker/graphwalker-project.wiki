@@ -6,7 +6,7 @@ In your Maven project, add this to your pom.xml file:
 <dependency>
    <groupId>org.graphwalker</groupId>
    <artifactId>graphwalker-core</artifactId>
-   <version>4.0.0-SNAPSHOT</version>
+   <version>4.0.0</version>
 </dependency>
 ```
 
@@ -25,7 +25,7 @@ Also, add this to the pom.xml file:
             <updatePolicy>never</updatePolicy> 
             <checksumPolicy>fail</checksumPolicy> 
         </snapshots> 
-        <id>sonatype-nexus-snapshots</id> 
+        <id>sonatype-nexuss</id> 
         <name>Sonatype Nexus Snapshots</name> 
         <url>https://oss.sonatype.org/content/repositories/snapshots</url> 
         <layout>default</layout> 
@@ -33,7 +33,7 @@ Also, add this to the pom.xml file:
 </repositories> 
 <pluginRepositories> 
     <pluginRepository> 
-        <id>sonatype-nexus-snapshots</id> 
+        <id>sonatype-nexuss</id> 
         <name>Sonatype Nexus Snapshots</name> 
         <url>https://oss.sonatype.org/content/repositories/snapshots</url> 
         <releases> 

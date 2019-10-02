@@ -2,7 +2,7 @@ This example will run a simulated test using GraphWalker, started as a REST serv
 
 ## Pre-requisites
 
-* [Latest GraphWalker standalone jar](http://graphwalker.github.io/content/archive/graphwalker-cli-3.4.2.jar) downloaded
+* [Latest GraphWalker standalone jar](https://github.com/GraphWalker/graphwalker-project/releases/download/4.0.0/graphwalker-cli-4.0.0.jar) downloaded
 * Java JRE version 8 installed
 * C# installed
 * git installed
@@ -20,7 +20,7 @@ In a terminal, start GraphWalker as a REST service
 
 ```console
 cd SmallModel
-java -jar graphwalker-cli-4.0.0-SNAPSHOT.jar -d all online -s RESTFUL -m SmallModel.graphml "random(edge_coverage(100))"`
+java -jar graphwalker-cli-4.0.0.jar -d all online -s RESTFUL -m SmallModel.graphml "random(edge_coverage(100))"`
 May 02, 2016 3:02:55 PM com.sun.jersey.server.impl.application.WebApplicationImpl _initiate
 INFO: Initiating Jersey application, version 'Jersey: 1.18.3 12/01/2014 08:23 AM'
 May 02, 2016 3:02:55 PM org.glassfish.grizzly.http.server.NetworkListener start

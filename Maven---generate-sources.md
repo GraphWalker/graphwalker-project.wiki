@@ -22,10 +22,10 @@ $ mvn graphwalker:generate-sources
 [INFO] Scanning for projects...
 [INFO] 
 [INFO] --------------< org.graphwalker.example:java-prestashop >---------------
-[INFO] Building GraphWalker PrestaShop Example 4.0.0-SNAPSHOT
+[INFO] Building GraphWalker PrestaShop Example 4.0.0
 [INFO] --------------------------------[ jar ]---------------------------------
 [INFO] 
-[INFO] --- graphwalker-maven-plugin:4.0.0-SNAPSHOT:generate-sources (default-cli) @ java-prestashop ---
+[INFO] --- graphwalker-maven-plugin:4.0.0:generate-sources (default-cli) @ java-prestashop ---
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------

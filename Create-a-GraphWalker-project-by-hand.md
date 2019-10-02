@@ -131,7 +131,7 @@ Create a file named `pom.xml`, and copy the following into it:
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <graphwalker.version>4.0.0-SNAPSHOT</graphwalker.version>
+        <graphwalker.version>4.0.0</graphwalker.version>
     </properties>
 
     <build>
@@ -202,7 +202,7 @@ And the outcome should look like this:
 [INFO] Scanning for projects...
 [INFO]                                                                         
 [INFO] ------------------------------------------------------------------------
-[INFO] Building GraphWalker Test 1.0.0-SNAPSHOT
+[INFO] Building GraphWalker Test 1.0.0
 [INFO] ------------------------------------------------------------------------
 [INFO] 
 [INFO] --- maven-resources-plugin:2.3:resources (default-resources) @ example ---

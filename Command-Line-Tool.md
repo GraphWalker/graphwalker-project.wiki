@@ -9,7 +9,7 @@ Create a file called `/usr/local/bin/gw` with the following content:
 
 ```console
 #!/bin/bash
-java -jar /<PATH TO JAR>/graphwalker-cli-4.0.0-SNAPSHOT.jar "$@"
+java -jar /<PATH TO JAR>/graphwalker-cli-4.0.0.jar "$@"
 ```
 
 Set the execution flag

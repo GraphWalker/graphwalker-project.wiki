@@ -36,7 +36,7 @@ Using Maven and the complete model from [model design step](/Model_design), crea
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <!-- Set graphwalker.version below to the version you wish to use. We recommend the latest stable version -->
-        <graphwalker.version>4.0.0-SNAPSHOT</graphwalker.version>
+        <graphwalker.version>4.0.0</graphwalker.version>
     </properties>
 
     <build>
