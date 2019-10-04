@@ -24,7 +24,7 @@ Using Maven and the complete model from [model design step](/Model_design), crea
 ```xml
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.1.xsd">
 
     <modelVersion>4.0.0</modelVersion>
 
@@ -36,7 +36,7 @@ Using Maven and the complete model from [model design step](/Model_design), crea
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <!-- Set graphwalker.version below to the version you wish to use. We recommend the latest stable version -->
-        <graphwalker.version>4.0.0</graphwalker.version>
+        <graphwalker.version>4.0.1</graphwalker.version>
     </properties>
 
     <build>

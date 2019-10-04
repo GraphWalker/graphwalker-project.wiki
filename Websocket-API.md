@@ -9,13 +9,13 @@ The models have to be uploaded using the [Websocket start API call](/websocket-s
 Start GraphWalker Websocket service on default port 8887 and debug level set to ALL.
 
 ```console
-java -jar graphwalker-cli-4.0.0.jar --debug all online
+java -jar graphwalker-cli-4.0.1.jar --debug all online
 ```
 
 Start GraphWalker Websocket service on port 9999 with no debug level.
 
 ```console
-java -jar graphwalker-cli-4.0.0.jar online --port 9999 --service WEBSOCKET
+java -jar graphwalker-cli-4.0.1.jar online --port 9999 --service WEBSOCKET
 ```
 
 See more about [command line options here](/cli-online/).

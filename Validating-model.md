@@ -9,10 +9,10 @@ $ mvn graphwalker:validate-models
 [INFO] Scanning for projects...
 [INFO] 
 [INFO] --------------< org.graphwalker.example:java-prestashop >---------------
-[INFO] Building GraphWalker PrestaShop Example 4.0.0
+[INFO] Building GraphWalker PrestaShop Example 4.0.1
 [INFO] --------------------------------[ jar ]---------------------------------
 [INFO] 
-[INFO] --- graphwalker-maven-plugin:4.0.0:validate-models (default-cli) @ java-prestashop ---
+[INFO] --- graphwalker-maven-plugin:4.0.1:validate-models (default-cli) @ java-prestashop ---
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------

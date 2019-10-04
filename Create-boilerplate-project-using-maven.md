@@ -4,7 +4,7 @@ This will show how to create a boilerplate GraphWalker project using the maven a
 From the command line, run:
 
 ```console
-mvn archetype:generate -B -DarchetypeGroupId=org.graphwalker -DarchetypeArtifactId=graphwalker-maven-archetype -DgroupId=com.company -DartifactId=myProject -DarchetypeVersion=4.0.0
+mvn archetype:generate -B -DarchetypeGroupId=org.graphwalker -DarchetypeArtifactId=graphwalker-maven-archetype -DgroupId=com.company -DartifactId=myProject -DarchetypeVersion=LATEST
 ```
 
 Move into the myProject folder, and test the project:
@@ -16,7 +16,7 @@ cd myProject
 Now, run a test:
 
 ```console
-mvn graphwalker:test
+mvn compile exec:java -Dexec.mainClass="com.company.Runner"
 ```
 
 You now have a complete GraphWalker project, and you also ran a test.
@@ -128,11 +128,11 @@ mvn graphwalker:test
 [INFO] Building GraphWalker Example 1.0
 [INFO] ------------------------------------------------------------------------
 [INFO] 
-[INFO] >>> graphwalker-maven-plugin:4.0.0:test (default-cli) @ myProject >>>
+[INFO] >>> graphwalker-maven-plugin:4.0.1:test (default-cli) @ myProject >>>
 [INFO] 
-[INFO] --- graphwalker-maven-plugin:4.0.0:validate-models (default-cli) @ myProject ---
+[INFO] --- graphwalker-maven-plugin:4.0.1:validate-models (default-cli) @ myProject ---
 [INFO] 
-[INFO] --- graphwalker-maven-plugin:4.0.0:generate-sources (default-cli) @ myProject ---
+[INFO] --- graphwalker-maven-plugin:4.0.1:generate-sources (default-cli) @ myProject ---
 SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
 SLF4J: Defaulting to no-operation (NOP) logger implementation
 SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
@@ -145,11 +145,11 @@ SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further detail
 [INFO] Changes detected - recompiling the module!
 [INFO] Compiling 2 source files to /myProject/target/classes
 [INFO] 
-[INFO] --- graphwalker-maven-plugin:4.0.0:generate-test-sources (generate-test-sources) @ myProject ---
+[INFO] --- graphwalker-maven-plugin:4.0.1:generate-test-sources (generate-test-sources) @ myProject ---
 [INFO] 
-[INFO] --- graphwalker-maven-plugin:4.0.0:validate-test-models (default-cli) @ myProject ---
+[INFO] --- graphwalker-maven-plugin:4.0.1:validate-test-models (default-cli) @ myProject ---
 [INFO] 
-[INFO] --- graphwalker-maven-plugin:4.0.0:generate-test-sources (default-cli) @ myProject ---
+[INFO] --- graphwalker-maven-plugin:4.0.1:generate-test-sources (default-cli) @ myProject ---
 [INFO] 
 [INFO] --- maven-resources-plugin:2.3:testResources (default-testResources) @ myProject ---
 [INFO] Using 'UTF-8' encoding to copy filtered resources.
@@ -158,15 +158,15 @@ SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further detail
 [INFO] --- maven-compiler-plugin:3.1:testCompile (default-testCompile) @ myProject ---
 [INFO] Nothing to compile - all classes are up to date
 [INFO] 
-[INFO] <<< graphwalker-maven-plugin:4.0.0:test (default-cli) @ myProject <<<
+[INFO] <<< graphwalker-maven-plugin:4.0.1:test (default-cli) @ myProject <<<
 [INFO] 
-[INFO] --- graphwalker-maven-plugin:4.0.0:test (default-cli) @ myProject ---
+[INFO] --- graphwalker-maven-plugin:4.0.1:test (default-cli) @ myProject ---
 [INFO] ------------------------------------------------------------------------
 [INFO]   _____             _   _ _ _     _ _                                   
 [INFO]  |   __|___ ___ ___| |_| | | |___| | |_ ___ ___                         
 [INFO]  |  |  |  _| . | . |   | | | | . | |  _| -_|  _|                        
 [INFO]  |_____|_| |__,|  _|_|_|_____|__,|_|_,_|___|_|                          
-[INFO]                |_|         (4.0.0)                            
+[INFO]                |_|         (4.0.1)                            
 [INFO] ------------------------------------------------------------------------
 SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
 SLF4J: Defaulting to no-operation (NOP) logger implementation

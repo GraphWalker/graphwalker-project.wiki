@@ -54,7 +54,7 @@ You can open this model in the [yEd tool](https://www.yworks.com/downloads#yEd)
 To verify the model:
 
 ```console
-$> java -jar graphwalker-cli-4.0.0.jar offline -m Login.graphml "random(edge_coverage(100))"
+$> java -jar graphwalker-cli-4.0.1.jar offline -m Login.graphml "random(edge_coverage(100))"
 e_Init
 v_ClientNotRunning
 e_StartClient

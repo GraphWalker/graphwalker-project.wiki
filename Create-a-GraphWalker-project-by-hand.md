@@ -131,7 +131,7 @@ Create a file named `pom.xml`, and copy the following into it:
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <graphwalker.version>4.0.0</graphwalker.version>
+        <graphwalker.version>4.0.1</graphwalker.version>
     </properties>
 
     <build>
