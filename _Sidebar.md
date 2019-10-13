@@ -49,4 +49,3 @@
   * [[Appium|Appium]]
   * [[Dependency Edge Coverage|Dependency-Edge-Coverage-example]]
   * [[Docker|Docker-example]]
-* [[Download|Download]]
