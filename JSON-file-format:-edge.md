@@ -16,12 +16,12 @@ A single GraphWalker edge representation in JSON.
 }
 ```
 
-See the format of [action in JSON format](../JSON-file-format%3A-action/).
+See the format of [action in JSON format](./JSON-file-format%3A-action).
 
 
 ## Example
 
-This is an example of an edge from the [PetClinic](../petclinic/) test.
+This is an example of an edge from the [PetClinic](./petclinic) test.
 
 ```json
 {
