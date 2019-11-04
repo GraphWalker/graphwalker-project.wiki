@@ -2,7 +2,7 @@ Path generators together with stop conditions will decide what strategy is used 
 
 ## Generators
 
-A generator is an algorithm that decides how to traverse a model. Different generators will generate different test sequences, and they will navigate in different ways. Multiple generators can be daisy chained, concatenated. 
+A **generator** is an algorithm that decides how to traverse a model. Different generators will generate different test sequences, and they will navigate in different ways. Multiple generators can be daisy chained, concatenated. 
 
 ### random( some stop condition(s) )
 
@@ -31,6 +31,8 @@ Will generate the shortest path to a specific vertex or edge.
 Will calculate and generate the shortest path through the model. The cost for every edge is set to 1.  This algorithm is not recommended because for larger models, and using data in the model [EFSM], it will take a considerable time to calculate.
 
 ## Stop conditions
+
+A **stop condition** is condition that decides when a path is completed. The generator will generate a new step in the path until the stop condition is fulfilled.
 
 ### edge_coverage( an integer representing percentage of desired edge coverage )
 
@@ -80,99 +82,93 @@ This special stop condition will never halt the generator.
 
 ## ***Examples***
 
+Will never stop generating a path sequence. Executes forever in a random fashion.
+
 ```console
-/*
- * Will never stop generating a path sequence. Executes forever in a random fashion.
-/*
 random(never)
+```
 
+Walk randomly until the vertex coverage has reached 100%.
 
-/*
- * Walk randomly until the vertex coverage has reached 100%.
-/*
+```console
 random(vertex_coverage(100))
+```
 
+Walk randomly until the edge coverage has reached 50%.
 
-/*
- * Walk randomly until the edge coverage has reached 50%.
-/*
+```console
 random(edge_coverage(50))
+```
 
+Walk randomly until the vertex `v_SomeVertex` is reached.
 
-/*
- * Walk randomly until the vertex v_SomeVertex is reached.
-/*
+```console
 random(reached_vertex(v_SomeVertex))
+```
 
+Walk the shortest path to the edge `e_SomeEdge` and then stop.
 
-/*
- * Walk the shortest path to the edge e_SomeEdge and then stop.
-/*
+```console
 a_star(reached_edge(e_SomeEdge))
+```
 
+Walk randomly until the requirement coverage has reached 100%.
 
-/*
- * Walk randomly until the requirement coverage has reached 100%.
-/*
+```console
 random(requirement_coverage(100))
+```
 
+Walk randomly for 500 seconds.
 
-/*
- * Walk randomly for 500 seconds.
-/*
+```console
 random(time_duration(500))
+```
 
+Walk randomly until the path sequence has reached a length of 24 elements of edges and vertices.
 
-/*
- * Walk randomly until the path sequence has reached a length of 24 elements of edges and vertices.
-/*
+```console
 random(length(24))
+```
 
+Walk randomly until the edge coverage has reached 100%, or we have executed for 500 seconds.
 
-/*
- * Walk randomly until the edge coverage has reached 100%,
- * or we have executed for 500 seconds.
-/*
+```console
 random(edge_coverage(100) or time_duration(500))
+```
 
+Walk randomly until the edge coverage has reached 100%, or we have executed for 500 seconds (same as above).
 
-/*
- * Walk randomly until the edge coverage has reached 100%,
- * or we have executed for 500 seconds (same as above).
-/*
+```console
 random(edge_coverage(100) || time_duration(500))
+```
 
+Walk randomly until the edge coverage has reached 100%, and we have reached the vertex `v_SomeVertex`.
 
-/*
- * Walk randomly until the edge coverage has reached 100%,
- * and we have reached the vertex v_SomeVertex.
-/*
+```console
 random(reached_vertex(v_SomeVertex) and edge_coverage(100))
+```
 
+Walk randomly until the edge coverage has reached 100%, and we have reached the vertex `v_SomeVertex` (same as above).
 
-/*
- * Walk randomly until the edge coverage has reached 100%,
- * and we have reached the vertex v_SomeVertex (same as above).
-/*
+```console
 random(reached_vertex(v_SomeVertex) && edge_coverage(100))
+```
 
+Walk randomly until we have executed for 500 seconds, or we have both reached vertex `v_SomeVertex` and reached 100% vertex coverage.
 
-/*
- * Walk randomly until we have executed for 500 seconds,
- * or we have both reached vertex v_SomeVertex and reached 100% vertex coverage.
-/*
+```console
 random((reached_vertex(v_SomeVertex) and vertex_coverage(100)) || time_duration(500))
+```
 
+Walk randomly until the edge coverage has reached 100% and we have reached the vertex `v_SomeVertex`. Then start using the next strategy: walk randomly for 1 hour.
 
-/*
- * Walk randomly until the edge coverage has reached 100% and we have reached the vertex v_SomeVertex.
- * Then start using the next strategy: walk randomly for 1 hour.
-/*
+```console
 random(reached_vertex(v_SomeVertex) and edge_coverage(100)) random(time_duration(3600))
+```
 
-/*
- * Walk randomly until all the edges with dependency higher or equal to 85% are reached.
-/*
+Walk randomly until all the edges with dependency higher or equal to 85% are reached.
+
+```console
 random(dependency_edge_coverage(85))
 ```
 
