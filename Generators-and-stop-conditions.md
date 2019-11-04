@@ -10,7 +10,7 @@ Navigate through the model in a completely random manner, also called "Drunkardâ
 
 ### weighted_random( some stop condition(s) )
 
-Same as the **random path generator** (see above), but will use the [weight](/yed_model_syntax/#keywords) keyword when generating a path. The weight is assigned to edges only, and it represents the probability of an edge getting chosen.
+Same as the **random path generator** (see above), but will use the [[weight|Creating a model using yEd#keywords]] keyword when generating a path. The weight is assigned to edges only, and it represents the probability of an edge getting chosen.
 
 ### quick_random( some stop condition(s) )
 
