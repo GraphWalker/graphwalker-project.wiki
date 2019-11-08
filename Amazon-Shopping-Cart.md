@@ -61,22 +61,20 @@ public class ShoppingCartTest extends ExecutionContext implements ShoppingCart {
 
 The annotation does the following 3 things:
 
-1. it tells GraphWalker to pick up this class as part of a test.
-2. The attribute `value` sets the path generator and stop condition for this model.<br>{: style=""}
+1. It tells GraphWalker to pick up this class as part of a test.
+2. The attribute `value` sets the path generator and stop condition for this model.
 
-   The path generator is set to `random`, using a stop condition which requires 100% coverage of all edges in the model. Read more about generators and stop conditions at [Generators and stop conditions](/generators_and_stop_conditions/)
-   {: style="color:gray; font-size: 90%"}
+   The path generator is set to `random`, using a stop condition which requires 100% coverage of all edges in the model. Read more about generators and stop conditions at [[Generators and stop conditions|Generators and stop conditions]]
    
-3. Sets the starting point of the path generation using the attribute `start` set to `e_StartBrowser`.<br>{: style=""}
+3. Sets the starting point of the path generation using the attribute `start` set to `e_StartBrowser`.
 
    The model has a node called `Start`, but you do not need it. The attribute `start` overrides that node. In our case with the Shopping Cart test we want the test to start with an edge, which is hard to do with yEd since it requires a source node for any edge.
-   {: style="color:gray; font-size: 90%"}
 
 ## Always dry run your models
 
 You should always verify your graphs before running your tests. You need to check that they do not misbehave. 
 
-* [Download the standalone jar file](/download/)
+* [Download the standalone jar file](http://graphwalker.github.io/#download)
 * From your command line, run:
 
 ```console
@@ -139,6 +137,5 @@ e_AddBookToCart, 1
 v_OtherBoughtBooks, 2
 :
 ```
-
 
 If you try this on your models and the command never stops, you have some logical problem with your test design, and might need to re-think the design. 
