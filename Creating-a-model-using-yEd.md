@@ -1,6 +1,5 @@
 This describes the syntax for GraphWalker and the rules for creating a model using the [yEd] model editor.
 
-
 ## The model is a directed graph
 
 The objective of the model is to express the expected behavior of the system under test. To do so, we use a [directed graph](http://en.wikipedia.org/wiki/Directed_graph), in which a vertex (or a node) represents some desired state, and the edges (arcs, arrows, transitions) represents whatever actions we need to do in order to achieve that desired state.
@@ -123,7 +122,7 @@ The syntax is:<br>
 REQTAG:String1, String2
 ```
 
-* ***weight*** - This keyword is only for edges. Can only be used with the [random generator](/generators_and_stop_conditions/#weighted_random-some-stop-conditions-). It holds a real value between 0 and 1, and represents the probability that the edge is chosen. For example, a value of 0.05 means a 5% chance of that edge being selected. The image below has 2 out-edges from vertex **v_LoginPrompted** that uses the keyword *weight*.<br>
+* ***weight*** - This keyword is only for edges. Can only be used with the [[weighted random generator|Generators and stop conditions#weighted_random-some-stop-conditions-]]. It holds a real value between 0 and 1, and represents the probability that the edge is chosen. For example, a value of 0.05 means a 5% chance of that edge being selected. The image below has 2 out-edges from vertex **v_LoginPrompted** that uses the keyword *weight*.<br>
 The syntax is:<br>
 ```
 weight=*float value between 0.0 and 1.0*
@@ -146,7 +145,7 @@ The mechanism that controls the jumping between the models is the keyword SHARED
 ![alt text](https://github.com/GraphWalker/graphwalker.github.io/raw/master/images/ModelC.png "Model C")
 ![alt text](https://github.com/GraphWalker/graphwalker.github.io/raw/master/images/ModelD.png "Model D")
 
-All models are loaded into GraphWalker, and the first model (Model A) is where the path generation is started. Using [graphwalker-cli](https://github.com/GraphWalker/graphwalker-cli), the command could look something like this:
+All models are loaded into GraphWalker, and the first model (Model A) is where the path generation is started. Using [[graphwalker-cli|Command-Line-Tool]], the command could look something like this:
 
 ```console
 java - jar graphwalker-cli-4.0.1.jar offline -m src/test/resources/graphml/shared_state/Model_A.graphml "random(edge_coverage(100))" \
