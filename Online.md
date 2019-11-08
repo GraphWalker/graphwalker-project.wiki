@@ -1,7 +1,5 @@
 Online testing means that a model-based testing tool connects directly to a System Under Test (SUT) and tests it dynamically. GraphWalker will start either as a WebSocket (default) or a HTTP REST server.
 
-[Read more about the difference between using GraphWalker as a RESTFUL or a WebSocket service](/content/docs/restful_vs_websocket)
-
 Options
 
 * `--json`, `-j`
