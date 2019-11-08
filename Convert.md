@@ -1,20 +1,20 @@
-# Convert
-
 Convert a graph in file format to some other format.
 
 Options
 
-* `--input`, `-i`<br>
-This command requires an input file.
+* `--input`, `-i`
 
-* `--format`, `-f`<br>
-Which format to convert into. Valid key words are: JSON (default),
-GRAPHML, DOT or JAVA<br>
-Default is JSON.
+  This command requires an input file.
 
-* `--blocked`, `-b`<br>
-This option enables or disables the [BLOCKED](/yed_model_syntax#keywords) feature. When "-b true" GraphWalker will filter out elements in models with the keyword BLOCKED. When "-b false" GraphWalker will not filter out any elements in models with the keyword BLOCKED. <br>
-Default is true.
+* `--format`, `-f`
+
+  Which format to convert into. Valid key words are: JSON (default), GRAPHML, DOT or JAVA.<br>
+  Default is JSON.
+
+* `--blocked`, `-b`
+
+  This option enables or disables the [[BLOCKED|Creating a model using yEd#keywords]] feature. When `-b true` GraphWalker will filter out elements in models with the keyword BLOCKED. When `-b false` GraphWalker will not filter out any elements in models with the keyword BLOCKED. <br>
+  Default is true.
 
 **Example:**
 
