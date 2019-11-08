@@ -10,7 +10,7 @@ GraphWalker has a couple of ready made Docker images in the Docker Image Library
 
 ## The Amazon Shopping Cart Example
 
-This example is explained more in detail [here](http://graphwalker.github.io/amazonShoppingCart/). But now we are going to run it using Docker:
+This example is explained more in detail [[here|Amazon Shopping Cart]]. But now we are going to run it using Docker:
 
 ```console
 docker pull graphwalker/amazon
