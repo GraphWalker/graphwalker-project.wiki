@@ -5,7 +5,7 @@
   * [[Test execution|Test-execution]]
 * Docs
   * [[Generators and stop conditions|Generators-and-stop-conditions]]
-  * [[Use custom generators|Use-custom-generators]]
+  * [[Creating and using a custom generator|Creating-and-using-a-custom-generator]]
   * [[Command line tool|Command-Line-Tool]]
     * [[offline|Offline]]
     * [[online|Online]]
