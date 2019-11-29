@@ -6,6 +6,6 @@ In your Maven project, add this to your pom.xml file:
 <dependency>
    <groupId>org.graphwalker</groupId>
    <artifactId>graphwalker-core</artifactId>
-   <version>4.0.1</version>
+   <version>4.1.0</version>
 </dependency>
 ```

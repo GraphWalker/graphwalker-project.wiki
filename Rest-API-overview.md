@@ -9,19 +9,19 @@ or loaded on command line.
 Start GraphWalker REST service on default port 8887 with debug level set to ALL.
 
 ```console
-java -jar graphwalker-cli-4.0.1.jar --debug all online --service RESTFUL
+java -jar graphwalker-cli-4.1.0.jar --debug all online --service RESTFUL
 ```
 
 Start GraphWalker REST service on port 9999 with no debug level.
 
 ```console
-java -jar graphwalker-cli-4.0.1.jar online --service RESTFUL --port 9999
+java -jar graphwalker-cli-4.1.0.jar online --service RESTFUL --port 9999
 ```
 
 Start GraphWalker REST using default port with full debug and a graphml model.
 
 ```console
-java -jar graphwalker-cli-4.0.1.jar -d all online -s RESTFUL -m ShoppingCart.graphml "random(edge_coverage(100))"
+java -jar graphwalker-cli-4.1.0.jar -d all online -s RESTFUL -m ShoppingCart.graphml "random(edge_coverage(100))"
 ```
 
 See more about [command line options here](/cli-online/).

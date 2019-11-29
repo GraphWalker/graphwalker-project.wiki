@@ -23,7 +23,7 @@ Have a look at what features [[GraphWalker offers|Features-of-GraphWalker]].
 ## Download it
 
 Either [download the standalone jar file](http://graphwalker.github.io#download), or include GraphWalker in your Java project. 
-Use the latest version **4.0.1**.
+Use the latest version **4.1.0**.
 
 In your Maven project, add this to your pom.xml file:
 
@@ -31,7 +31,7 @@ In your Maven project, add this to your pom.xml file:
 <dependency>
    <groupId>org.graphwalker</groupId>
    <artifactId>graphwalker-core</artifactId>
-   <version>4.0.1</version>
+   <version>4.1.0</version>
 </dependency>
 ```
 

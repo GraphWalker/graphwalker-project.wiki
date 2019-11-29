@@ -16,7 +16,7 @@ Options
 Generate python source code for the Login.graphml model,
 
 ```console
-java -jar graphwalker-4.0.1.jar source -i Login.graphml python.template
+java -jar graphwalker-4.1.0.jar source -i Login.graphml python.template
 ```
 
 * [Login.graphml](https://raw.githubusercontent.com/GraphWalker/graphwalker-project/b604d282087db9776ebf9c4887a1224dcb642567/graphwalker-cli/src/test/resources/graphml/shared_state/Login.graphml)
@@ -61,10 +61,10 @@ HEADER<{{
 import requests,json
 ##
 ## 1) Generate python stub source code:
-##    java -jar graphwalker-4.0.1-jar source -i model.graphml python.template > model.py
+##    java -jar graphwalker-4.1.0-jar source -i model.graphml python.template > model.py
 ##
 ## 2) Start graphwalker:
-##    java -jar graphwalker-4.0.1.jar online --service RESTFUL -m model.graphml "random(edge_coverage(100))"
+##    java -jar graphwalker-4.1.0.jar online --service RESTFUL -m model.graphml "random(edge_coverage(100))"
 ##
 ## 3) Run the python program:
 ##    python model.py
@@ -96,10 +96,10 @@ use warnings;
 
 ##
 ## 1) Generate perl stub source code:
-##    java -jar graphwalker-4.0.1.jar source -i model.graphml perl.template > model.perl
+##    java -jar graphwalker-4.1.0.jar source -i model.graphml perl.template > model.perl
 ##
 ## 2) Start graphwalker:
-##    java -jar graphwalker-4.0.1.jar online -s RESTFUL -m model.graphml "random(edge_coverage(100))"
+##    java -jar graphwalker-4.1.0.jar online -s RESTFUL -m model.graphml "random(edge_coverage(100))"
 ##
 ## 3) Run the perl program:
 ##    perl login.perl http://localhost:8887/graphwalker
