@@ -276,7 +276,7 @@ This verifies the basic flow of the model. Using the [A* algorithm](generators_a
 @Test
 public void runSmokeTest() {
     :
-    .setPathGenerator(new AStarPath(new ReachedVertex("v_Browse")))
+                        new AStarPath(new ReachedVertex("v_Browse")))
     :
 }
 ```
@@ -288,7 +288,7 @@ This is a test where GraphWalker covers the complete graph. It will start from *
 @Test
 public void runFunctionalTest() {
     :
-    .setPathGenerator(new RandomPath(new EdgeCoverage(100)))
+                        new RandomPath(new EdgeCoverage(100)))
     :
 }
 ```
@@ -300,7 +300,7 @@ We ask GraphWalker to randomly walk the model until the stop condition is fulfil
 @Test
 public void runStabilityTest() {
     :
-    .setPathGenerator(new RandomPath(new TimeDuration(30, TimeUnit.SECONDS)))
+                        new RandomPath(new TimeDuration(30, TimeUnit.SECONDS)))
     :
 }
 ```
