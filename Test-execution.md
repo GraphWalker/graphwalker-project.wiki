@@ -164,7 +164,9 @@ import org.graphwalker.core.condition.TimeDuration;
 import org.graphwalker.core.generator.AStarPath;
 import org.graphwalker.core.generator.RandomPath;
 import org.graphwalker.core.machine.ExecutionContext;
+import org.graphwalker.core.model.Edge;
 import org.graphwalker.java.test.TestBuilder;
+import org.graphwalker.java.test.TestExecutor;
 import org.junit.Test;
 
 import java.nio.file.Path;
@@ -231,31 +233,28 @@ public class SimpleTest extends ExecutionContext implements Login {
     @Test
     public void runSmokeTest() {
         new TestBuilder()
-            .setModel(MODEL_PATH)
-            .setContext(new SimpleTest())
-            .setPathGenerator(new AStarPath(new ReachedVertex("v_Browse")))
-            .setStart("e_Init")
-            .execute();
+                .addContext(new SimpleTest().setNextElement(new Edge().setName("e_Init").build()),
+                        MODEL_PATH,
+                        new AStarPath(new ReachedVertex("v_Browse")))
+                .execute();
     }
 
     @Test
     public void runFunctionalTest() {
         new TestBuilder()
-            .setModel(MODEL_PATH)
-            .setContext(new SimpleTest())
-            .setPathGenerator(new RandomPath(new EdgeCoverage(100)))
-            .setStart("e_Init")
-            .execute();
+                .addContext(new SimpleTest().setNextElement(new Edge().setName("e_Init").build()),
+                        MODEL_PATH,
+                        new RandomPath(new EdgeCoverage(100)))
+                .execute();
     }
 
     @Test
     public void runStabilityTest() {
         new TestBuilder()
-            .setModel(MODEL_PATH)
-            .setContext(new SimpleTest())
-            .setPathGenerator(new RandomPath(new TimeDuration(30, TimeUnit.SECONDS)))
-            .setStart("e_Init")
-            .execute();
+                .addContext(new SimpleTest().setNextElement(new Edge().setName("e_Init").build()),
+                        MODEL_PATH,
+                        new RandomPath(new TimeDuration(30, TimeUnit.SECONDS)))
+                .execute();
     }
 }
 ```
