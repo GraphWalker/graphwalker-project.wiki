@@ -41,7 +41,7 @@ The above is a simple test. In fact, it is just one possible path through the mo
 
 The complete model could look something like this:
 
-<a href="http://graphwalker.github.io/imagesLogin.graphml" title="Spotify login feature on desktop"><img alt="Complete Login model" src="http://graphwalker.github.io/images/Login.png"></a>
+<a href="http://graphwalker.github.io/images/Login.graphml" title="Spotify login feature on desktop"><img alt="Complete Login model" src="http://graphwalker.github.io/images/Login.png"></a>
 
 ### Verifying the correctness of the model
 
