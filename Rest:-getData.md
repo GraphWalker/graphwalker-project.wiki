@@ -2,7 +2,7 @@
 
 The Rest call `getData` is used to ask GraphWalker for the current data values of the current model.
  
-**POST Request**
+**GET Request**
 
 http://service-host:8887/graphwalker/getData
 
