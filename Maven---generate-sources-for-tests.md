@@ -22,10 +22,10 @@ $ mvn graphwalker:generate-test-sources
 [INFO] Scanning for projects...
 [INFO] 
 [INFO] --------------< org.graphwalker.example:java-prestashop >---------------
-[INFO] Building GraphWalker PrestaShop Example 4.1.0
+[INFO] Building GraphWalker PrestaShop Example 4.2.0
 [INFO] --------------------------------[ jar ]---------------------------------
 [INFO] 
-[INFO] --- graphwalker-maven-plugin:4.1.0:generate-test-sources (default-cli) @ java-prestashop ---
+[INFO] --- graphwalker-maven-plugin:4.2.0:generate-test-sources (default-cli) @ java-prestashop ---
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------

@@ -42,7 +42,7 @@ Tells GraphWalker where to start the execution. `v_NotesListView` will be the fi
 The above is equivalent to running the following in offline mode:
 
 ```console
-java -jar graphwalker-cli-4.1.0.jar offline -m NotesList.graphml "random(edge_coverage(100))"
+java -jar graphwalker-cli-4.2.0.jar offline -m NotesList.graphml "random(edge_coverage(100))"
 ```
 
 ## Steps to execute the project

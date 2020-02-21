@@ -165,10 +165,10 @@ $ mvn compile exec:java -Dexec.mainClass="com.company.Runner"
 [INFO] Scanning for projects...
 [INFO] 
 [INFO] ------------< org.graphwalker:graphwalker-maven-archetype >-------------
-[INFO] Building GraphWalker Example 4.1.0
+[INFO] Building GraphWalker Example 4.2.0
 [INFO] --------------------------------[ jar ]---------------------------------
 [INFO] 
-[INFO] --- graphwalker-maven-plugin:4.1.0:generate-sources (generate-sources) @ graphwalker-maven-archetype ---
+[INFO] --- graphwalker-maven-plugin:4.2.0:generate-sources (generate-sources) @ graphwalker-maven-archetype ---
 [INFO] 
 [INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ graphwalker-maven-archetype ---
 [INFO] Using 'UTF-8' encoding to copy filtered resources.
