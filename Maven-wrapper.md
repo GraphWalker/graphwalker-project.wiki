@@ -5,15 +5,14 @@ everything necessary to run your Maven build.
 
 The official documentation is [here](https://github.com/takari/maven-wrapper).
 
-Normally you instruct users to install a specific version of Apache Maven, put
-it on the PATH and then run the `mvn` command like the following:
+Normally, a specific version of Apache Maven needs to be installed on our machine, put on the PATH and then run using the `mvn` command like the following:
 
 ```bash
 mvn clean install
 ```
 
-But now, with a Maven Wrapper setup, you can instruct users to run wrapper
-scripts:
+But now, with a Maven Wrapper setup, you can run maven wrapper
+scripts instead:
 
 ```bash
 ./mvnw clean install
@@ -26,8 +25,8 @@ mvnw.cmd clean install
 ```
 
 A normal Maven build will be executed with the one important change that if the
-user doesn't have the necessary version of Maven specified in
-`.mvn/wrapper/maven-wrapper.properties` it will be downloaded for the user
+you doesn't have the necessary version of Maven specified in
+`.mvn/wrapper/maven-wrapper.properties` it will be downloaded for the you
 first, installed and then used.
 
 Subsequent uses of `mvn`/`mvnw.cmd` use the previously downloaded, specific
