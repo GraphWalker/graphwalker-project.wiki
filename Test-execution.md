@@ -1,6 +1,6 @@
 # Creating the test code
 
-The test path execution currently can be done in two ways: [step by step test](/create_a_small_test) creation or by [maven goal triggering](/create_a_test_using_maven).    
+The test path execution currently can be done in two ways: [[step by step test|Create-a-GraphWalker-project-by-hand]] or by the help of [[maven|Create-boilerplate-project-using-maven]].    
 
 An example of step by step test creation is presented here.  
 Using Maven and the complete model from [model design step](https://github.com/GraphWalker/graphwalker-project/wiki/How-to-create-a-model), create all the stub code needed.
