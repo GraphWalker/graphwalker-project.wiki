@@ -5,7 +5,7 @@ GraphWalker accepts file formats in JSON. Multiple models and their data can be 
 ```
 {
   "name": "<Name of the test>",
-  "seed": NUMBER,
+  "seed": <NUMBER>,
   "models": [
     {
       <MODEL IN JSON FORMAT>
