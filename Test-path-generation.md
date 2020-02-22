@@ -13,5 +13,4 @@ And examples could look like this:
 <img src="http://graphwalker.github.io/images/LoginWithReached_v_Browse.png" alt="LoginWithReached_v_Browse">
 
 GraphWalker has plenty of ways to cover your model, both exhaustively and effectively.   
-The full list of path generation methods can be seen in [generators and stop conditions](/generators_and_stop_conditions).  
-After choosing test selection criteria you can go to the selection of [test path generation type](/Test_paths_generation)
+The full list of path generation methods can be seen in [[generators and stop conditions|Generators-and-stop-conditions]].  
