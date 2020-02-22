@@ -21,6 +21,7 @@
     * [[Validating models|Validating-model]]
     * [[Validating models in test folder|Validating-models-in-test-folder]]
     * [[Monitor model files for changes|Monitor-for-model-changes]]
+  * [[Maven Wrapper|Maven-wrapper]]
   * [[How to|How-to]]
   * [[REST API|Rest-API-overview]]
     * [[load|Rest:-load]]
