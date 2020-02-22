@@ -38,7 +38,7 @@
 
 In offline mode the path generation is done once, and it is not directly connected to any test automation code. The path needs to be stored in some intermediate format. Typically, the path is generated from command line, and the output stored on file. The content of the file is then used by your test automation to drive tests.
 
-Offline mode is described in detail [here](/Test_paths_generation/#offline).
+Offline mode is described in detail [here]([[Offline]]).
 
 ### Online
 
