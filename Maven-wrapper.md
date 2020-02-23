@@ -1,4 +1,4 @@
-With version 4.2.0, the maven wrapper was introduced. 
+With version 4.2.0, the maven wrapper was introduced, eliminating the need to manually install Maven.
 
 The Maven Wrapper is an easy way to ensure a user of your Maven build has
 everything necessary to run your Maven build.
