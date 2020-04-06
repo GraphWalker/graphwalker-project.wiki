@@ -1,6 +1,6 @@
 # GraphWalker 
 
-GraphWalker is an [Model-Based testing](https://en.wikipedia.org/wiki/Model-based_testing) tool. It reads models in the shape of [directed graphs](https://en.wikipedia.org/wiki/Directed_graph), and generates [test] paths from these graphs.
+**GraphWalker** is an [Model-Based testing](https://en.wikipedia.org/wiki/Model-based_testing) tool. It reads models in the shape of [directed graphs](https://en.wikipedia.org/wiki/Directed_graph), and generates [test] paths from these graphs.
 
 A model can look like the one in the following image. The model is collection of arrows and nodes and together they create a graph.
 
@@ -11,12 +11,16 @@ A model can look like the one in the following image. The model is collection of
 
 ## What GraphWalker does
 
-Given a model and a generator rule, GraphWalker by mathematical algorithms generates a path which corresponds to your test idea. This image illustrates such a result.
+Given a model and a generator rule, GraphWalker by different algorithms generates a path which corresponds to your test idea. This image illustrates such a result.
 
 [[img/Login_run.gif|alt=GraphWalker generating a path]]
 
+The generator used above, generates a **random walk** and ends when **all edges** has been covered.
+
+In GraphWalker that is expressed like: `random(edge_coverage(100))`
+
 Then this path would be provided to the tool of your choice to execute the test.  
-In other words, GraphWalker is a test generation tool.  
+In other words, GraphWalker is a test generation tool.
 
 Have a look at what features [[GraphWalker offers|Features-of-GraphWalker]].
 
