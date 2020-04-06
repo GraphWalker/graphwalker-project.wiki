@@ -4,7 +4,7 @@ GraphWalker is an [Model-Based testing](https://en.wikipedia.org/wiki/Model-base
 
 A model can look like the one in the following image. The model is collection of arrows and nodes and together they create a graph.
 
-[[img/Login_model_only.png|alt=Login model]]
+[[img/Login.png|alt=Login model]]
 
 * An arrow represents an action.
 * A node represents a verification.
