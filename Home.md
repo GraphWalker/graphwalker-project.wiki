@@ -12,8 +12,8 @@ A model can look like the one in the following image. The model is collection of
 ## What GraphWalker does
 
 Given a model and a generator rule, GraphWalker by mathematical algorithms generates a path which corresponds to your test idea. This image illustrates such a result.
-  
-<img src="https://github.com/GraphWalker/graphwalker.github.io/blob/master/images/LoginWithPath.png" alt="LoginWithPath">  
+
+[[img/Login_run.gif|alt=GraphWalker generating a path]]
 
 Then this path would be provided to the tool of your choice to execute the test.  
 In other words, GraphWalker is a test generation tool.  
