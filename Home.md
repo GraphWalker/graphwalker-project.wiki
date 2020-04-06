@@ -4,7 +4,7 @@ GraphWalker is an [Model-Based testing](https://en.wikipedia.org/wiki/Model-base
 
 A model can look like the one in the following image. The model is collection of arrows and nodes and together they create a graph.
 
-[[Login.png]]
+[[Login.png|alt=text]]
 
 <img src="https://github.com/GraphWalker/graphwalker.github.io/blob/master/images/Login.png" alt="Model">  
 
