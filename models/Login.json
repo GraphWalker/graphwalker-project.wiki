@@ -1,0 +1,152 @@
+{
+    "models": [
+        {
+            "name": "Login",
+            "id": "853429e2-0528-48b9-97b3-7725eafbb8b5",
+            "generator": "random(edge_coverage(100))",
+            "actions": [
+                "rememberMe = false;",
+                "validLogin = false;"
+            ],
+            "vertices": [
+                {
+                    "id": "n1",
+                    "name": "v_ClientNotRunning",
+                    "sharedState": "",
+                    "actions": [],
+                    "requirements": [],
+                    "properties": {
+                        "x": 291.3159399019885,
+                        "y": -53.8203620996063,
+                        "description": "Start the client process"
+                    }
+                },
+                {
+                    "id": "n2",
+                    "name": "v_LoginPrompted",
+                    "actions": [],
+                    "requirements": [],
+                    "properties": {
+                        "x": 88.5,
+                        "y": 142.92865069668028,
+                        "description": "Thus shla be prompted for user credentilas"
+                    }
+                },
+                {
+                    "id": "n3",
+                    "name": "v_Browse",
+                    "sharedState": "",
+                    "actions": [],
+                    "requirements": [],
+                    "properties": {
+                        "x": 515.890901020755,
+                        "y": 159.27632957072024,
+                        "description": "A successful login is expected.\nThe user is presented with the initial view of the client."
+                    }
+                },
+                {
+                    "id": "Start",
+                    "actions": [],
+                    "requirements": [],
+                    "properties": {
+                        "x": 621.0523032396748,
+                        "y": 274.1616830756566
+                    }
+                }
+            ],
+            "edges": [
+                {
+                    "id": "e1",
+                    "name": "e_StartClient",
+                    "guard": "!rememberMe || !validLogin",
+                    "actions": [],
+                    "requirements": [],
+                    "properties": [],
+                    "sourceVertexId": "n1",
+                    "targetVertexId": "n2"
+                },
+                {
+                    "id": "e2",
+                    "name": "e_ValidPremiumCredentials",
+                    "actions": [
+                        "validLogin = true;"
+                    ],
+                    "requirements": [],
+                    "properties": {
+                        "description": "Log in a s Premium user, using valid credentials"
+                    },
+                    "sourceVertexId": "n2",
+                    "targetVertexId": "n3"
+                },
+                {
+                    "id": "e3",
+                    "name": "e_Logout",
+                    "actions": [
+                        "validLogin = false;"
+                    ],
+                    "requirements": [],
+                    "properties": {
+                        "description": "Logout current user from Spotify"
+                    },
+                    "sourceVertexId": "n3",
+                    "targetVertexId": "n2"
+                },
+                {
+                    "id": "e4",
+                    "name": "e_Exit",
+                    "actions": [],
+                    "requirements": [],
+                    "properties": {
+                        "description": "Exit and shutdown the client process"
+                    },
+                    "sourceVertexId": "n3",
+                    "targetVertexId": "n1"
+                },
+                {
+                    "id": "e5",
+                    "name": "e_ToggleRememberMe",
+                    "actions": [
+                        "rememberMe =! rememberMe;"
+                    ],
+                    "requirements": [],
+                    "properties": [],
+                    "sourceVertexId": "n2",
+                    "targetVertexId": "n2"
+                },
+                {
+                    "id": "e6",
+                    "name": "e_Close",
+                    "actions": [],
+                    "requirements": [],
+                    "properties": [],
+                    "sourceVertexId": "n2",
+                    "targetVertexId": "n1"
+                },
+                {
+                    "id": "e7",
+                    "name": "e_StartClient",
+                    "guard": "rememberMe && validLogin",
+                    "actions": [],
+                    "requirements": [],
+                    "properties": [],
+                    "sourceVertexId": "n1",
+                    "targetVertexId": "n3"
+                },
+                {
+                    "id": "e8",
+                    "name": "e_InvalidCredentials",
+                    "actions": [
+                        "validLogin = false;"
+                    ],
+                    "requirements": [],
+                    "properties": [],
+                    "sourceVertexId": "n2",
+                    "targetVertexId": "n2"
+                }
+            ],
+            "startElementId": "n1"
+        }
+    ],
+    "selectedModelIndex": 0,
+    "selectedElementId": "n1"
+}
