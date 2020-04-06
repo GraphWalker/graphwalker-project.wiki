@@ -39,7 +39,7 @@ The above is a simple test. In fact, it is just one possible path through the mo
 
 The complete model could look something like this:
 
-[[/img/LoginExtended.png|alt=Extended model]]
+[[/img/LoginExtendedUseCase.png|alt=Extended model]]
 
 ### Verifying the correctness of the model
 
