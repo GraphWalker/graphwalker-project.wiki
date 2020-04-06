@@ -5,3 +5,7 @@ To get the Studio up running:
 * open the URL `localhost:9090/studio.html` from a browser
 
 ## Create a model in Studio
+
+When the Studio is launched, start with your first model.
+
+[[/img/Create_new_model.gif]]
