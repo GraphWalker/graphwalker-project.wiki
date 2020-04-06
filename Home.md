@@ -3,6 +3,7 @@
 GraphWalker is an [Model-Based testing](https://en.wikipedia.org/wiki/Model-based_testing) tool. It reads models in the shape of [directed graphs](https://en.wikipedia.org/wiki/Directed_graph), and generates [test] paths from these graphs.
 
 A model can look like the one in the following image. The model is collection of arrows and nodes and together they create a graph.
+![Login model](/img/Login.png)
 
 <img src="https://github.com/GraphWalker/graphwalker.github.io/blob/master/images/Login.png" alt="Model">  
 
