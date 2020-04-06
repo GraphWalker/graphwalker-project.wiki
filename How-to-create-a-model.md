@@ -39,66 +39,10 @@ The above is a simple test. In fact, it is just one possible path through the mo
 
 The complete model could look something like this:
 
-[[/img/LoginExtended.png|alt=Happy path]]
+[[/img/LoginExtended.png|alt=Extended model]]
 
 ### Verifying the correctness of the model
 
-Before venturing into the coding part, we need to verify whether the model is correct, according to the GraphWalker syntax rules.  
-[[See GraphWalker modeling syntax|Creating-a-model-using-yEd]]
+To verifying the model press the play button, and see if the traversing of th model is as expected.
 
-Download the model above by right-clicking on it and select "Save link as...". Save it as Login.graphml.  
-You can open this model in the [yEd tool](https://www.yworks.com/downloads#yEd)
-
-To verify the model:
-
-```console
-$> java -jar graphwalker-cli-4.2.0.jar offline -m Login.graphml "random(edge_coverage(100))"
-e_Init
-v_ClientNotRunning
-e_StartClient
-v_LoginPrompted
-e_InvalidCredentials
-v_LoginPrompted
-e_ValidPremiumCredentials
-v_Browse
-e_Logout
-v_LoginPrompted
-e_Close
-v_ClientNotRunning
-e_StartClient
-v_LoginPrompted
-e_Close
-v_ClientNotRunning
-e_StartClient
-v_LoginPrompted
-e_Close
-v_ClientNotRunning
-e_StartClient
-v_LoginPrompted
-e_Close
-v_ClientNotRunning
-e_StartClient
-v_LoginPrompted
-e_InvalidCredentials
-v_LoginPrompted
-e_ValidPremiumCredentials
-v_Browse
-e_Exit
-v_ClientNotRunning
-e_StartClient
-v_LoginPrompted
-e_ValidPremiumCredentials
-v_Browse
-e_Exit
-v_ClientNotRunning
-e_StartClient
-v_LoginPrompted
-e_ToggleRememberMe
-v_LoginPrompted
-e_Close
-v_ClientNotRunning
-e_StartClient
-v_Browse
-```
-
-A test sequence is generated. This is an offline generated test. No errors or other warning messages were generated, which means that the model is correct.
+[[/img/VerifyingLoginExtended.gif|alt=Verifying extended model]]
