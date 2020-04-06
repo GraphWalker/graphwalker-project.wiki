@@ -22,7 +22,9 @@ In GraphWalker that is expressed like: `random(edge_coverage(100))`
 Then this path would be provided to the tool of your choice to execute the test.  
 In other words, GraphWalker is a test generation tool.
 
-Have a look at what features [[GraphWalker offers|Features-of-GraphWalker]].
+## Creating models
+
+To start creating model, the tool **GraphWalker Studio** is used. Find out more how that tool works.
 
 ## Download it
 
