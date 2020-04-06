@@ -15,21 +15,19 @@ The feature is supposed to work like this:
 
 Designing a test for the first 2 steps, a model could look something like this:
 
-<img src="http://graphwalker.github.io/images/Login-first.png" alt="Login model, first iteration" align="left">
+[[/img/Happy_Case.png|alt=Happy path]]
 
-1. The **Start** vertex is where the test starts.
+1. The starting point is the green colored element **e_Init**, we remove all cache, and kill any previous client processes. Since the test might be restarted, stored credentials on disk might still exist, so we need to get rid of it. Also, restarted tests could have stopped in a state where the client is still running.
 
-2. In **e_Init**, we remove all cache, and kill any previous client processes. Since the test might be restarted, stored credentials on disk might still exist, so we need to get rid of it. Also, restarted tests could have stopped in a state where the client is still running.
+1. **v_ClientNotRunning** will assert that there is no Spotify client process running.
 
-3. **v_ClientNotRunning** will assert that there is no Spotify client process running.
+1. **e_StartClient** starts the client.
 
-4. **e_Start** starts the client.
+1. **v_LoginPrompted** asserts that the login dialog is displayed and correctly rendered.
 
-5. **v_LoginPrompted** asserts that the login dialog is displayed and correctly rendered.
+1. **e_ValidPremiumCredentials** enters a valid username and password and clicks the **Sign In** button.
 
-6. **e_ValidCredentials** enters a valid username and password and clicks the **Sign In** button.
-
-7. **v_Browse** asserts that the Browse view is correctly displayed.
+1. **v_ClientStarted** asserts that the Browse view is correctly displayed.
 
 The above is a simple test. In fact, it is just one possible path through the model. It could be called the [basic flow](http://en.wikipedia.org/wiki/Use_case#Example) in a use case. To make the test a better regression test, we extend the model.
 
