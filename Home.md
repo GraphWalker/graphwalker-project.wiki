@@ -24,7 +24,7 @@ In other words, GraphWalker is a test generation tool.
 
 ## Creating models
 
-To start creating model, the tool **GraphWalker Studio** is used. [[Find out how Studio works here|GraphWalker-Studio]].
+To start creating models, the tool **GraphWalker Studio** is used. [[Find out how Studio works here|GraphWalker-Studio]].
 
 ## Download it
 
