@@ -33,7 +33,8 @@ docker run -ti --rm -e DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix \
 ```
 
 ## The graph
-<a download="ShoppingCart.graphml" href="http://graphwalker.github.io/content/resources/ShoppingCart.graphml"><img src="http://graphwalker.github.io/images/amazonShoppingCart_small.png" alt="Model" align="right"/></a>
+
+[[img/AmazonModel.png|alt=Shopping cart model]]
 
 The test is designed using [yEd](http://www.yworks.com/en/products/yfiles/yed/). If you click on the graph to the right and save the file as ShoppingCart.graphml, you can open it in yEd and have a closer look at it.
 
