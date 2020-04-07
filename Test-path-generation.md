@@ -7,7 +7,8 @@ Those rules consists of two parts - "how to cover" and "what to cover". The patt
 
 And examples could look like this:  
 **random(edge_coverage(100))** - walk through the model randomly until all (100%) edges have been reached
-<img src="http://graphwalker.github.io/images/LoginWithAllCoveredEdges.png" alt="LoginWithAllCoveredEdges">
+
+[[img/LoginExtendedAllEdgesCovered.png|alt=All edges covered]]
 
 **a_star(reached_vertex(v_Browse))** - generate a shortest path through the model to the vertex "v_Browse"  
 <img src="http://graphwalker.github.io/images/LoginWithReached_v_Browse.png" alt="LoginWithReached_v_Browse">
