@@ -39,6 +39,8 @@ The video below shows the PetClinic test using maven from the command line:
 mvn graphwalker:test
 ```
 
+[![Video of PetClinc](https://img.youtube.com/vi/y251HEaTnus/0.jpg)](https://www.youtube.com/watch?v=y251HEaTnus)
+
 ## Docker
 Another way of running the same test is using [docker](https://www.docker.com/). The advantage is that Firefox with the specific version 47.0.1 is pre-installed, eliminating conflicts with newer versions of Firefox and versions of Selenium. Also, the petclinic webserver is installed and launched at startup automatically.
 You need to have docker installed on you machine. Currently this is only confirmed to work on Linux.
