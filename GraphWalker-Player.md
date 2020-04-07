@@ -58,7 +58,12 @@ The Websocket Sever will be started using the port `8887` in the example above.
 * Vertices and edges in light blue colors, are not yet visited (or executed by the test).
 * When a vertex or edge is visited, it vill be colored light gray..
 * An edge or vertex currently being executed by the test  will be highlighted with a black border.
-* When many models are used, the will be placed next to each other by the Player. In ranomd order, and using a grid layout for the individual model.
+* When many models are used, the will be placed next to each other by the Player. In random order, and using a grid layout for the individual model.
+
+Below is a video of the GraphWalker Player rendering the [[PetClinic test|PetClinic]] in real time.
+
+[![Video of the Player](https://img.youtube.com/vi/pljprwRlKbI/0.jpg)](https://www.youtube.com/watch?v=pljprwRlKbI)
+
 
 ## Troubleshooting, Problems and 'Gotchas'
 
