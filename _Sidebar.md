@@ -1,5 +1,6 @@
 * [[Home|Home]]
   * [[GraphWalker Studio|GraphWalker-Studio]]
+  * [[GraphWalker Player|GraphWalker-Player]]
   * [[Features|Features-of-GraphWalker]]
   * [[Creating a model|How-to-create-a-model]]
   * [[Test path generation|Test-path-generation]]
