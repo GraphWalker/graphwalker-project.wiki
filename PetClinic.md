@@ -57,25 +57,25 @@ The models can be found in folder:
 src/main/resources/com/company/
 ```
 
-When opened in yEd, the models will look like this:
+When opened in **GraphWalker Studio**, the models will be opened look like this:
 
 ### The main model: PetClinic
 
-<img src="https://raw.githubusercontent.com/GraphWalker/graphwalker-example/master/java-petclinic/src/main/resources/com/company/PetClinicSharedState.png" alt="PetClinic">
+[[img/PetClinic_Home.png|alt=Home]]
 
 ### The Find Owners model
 
-<img src="https://raw.githubusercontent.com/GraphWalker/graphwalker-example/master/java-petclinic/src/main/resources/com/company/FindOwnersSharedState.png" alt="FindOwners">
+[[img/PetClinic_FindOwners.png|alt=Find owners]]
 
 ### The Veterinarians model
 
-<img src="https://raw.githubusercontent.com/GraphWalker/graphwalker-example/master/java-petclinic/src/main/resources/com/company/VeterinariensSharedState.png" alt="Veterinariens">
+[[img/PetClinic_Veterinarians.png|alt=Veterinarians]]
 
 ### The Owner Information model
 
-<img src="https://raw.githubusercontent.com/GraphWalker/graphwalker-example/master/java-petclinic/src/main/resources/com/company/OwnerInformationSharedState.png" alt="OwnerInformation">
+[[img/PetClinic_OwnerInformation.png|alt=Owner information]]
 
 ### The New Owner model
 
-<img src="https://raw.githubusercontent.com/GraphWalker/graphwalker-example/master/java-petclinic/src/main/resources/com/company/NewOwnerSharedState.png" alt="NewOwner">
+[[img/PetClinic_NewOwner.png|alt=New owner]]
 
