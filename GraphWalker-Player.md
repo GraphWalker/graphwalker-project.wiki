@@ -43,7 +43,7 @@ The Websocket Sever will be started using the port `8887` in the example above.
 
 ## The Player
 
-* Download the [index.html](index.html) file to your computer.
+* Download the [index.html](https://raw.githubusercontent.com/GraphWalker/graphwalker-player/master/index.html) file to your computer.
 * Add to the url where your test runs, and the port used by your tests Websocket server: <br>
   * `wsURI=localhost:8887`<br>
  If your test runs on the same machine as your player, use `localhost`, otherwise, use the IP address to the machine where your tests is running.<br>
