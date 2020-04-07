@@ -29,7 +29,7 @@ mvn graphwalker:test
 ```
 
 ## The test
-The tests are designed using [yEd](http://www.yworks.com/en/products/yfiles/yed/). The test design is divided into 5 models. 
+The tests are designed using **GraphWalker Studio**. The test design is divided into 5 models. 
 
 What you should expect when running the test is that Firefox will open, and that the test will start navigating around the Pet Clinic web site.
 
