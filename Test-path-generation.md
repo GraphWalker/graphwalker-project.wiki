@@ -16,7 +16,7 @@ In the model above, all elements are colored green because GraphWalker has trave
 
 [[img/LoginExtendedAStar.png|alt=Shortest path]]
 
-In the model above, only the elements in the shortest path to **v_ClientStarted** has been colored green, meaning they have been traversed.
+In the model above, only the elements in the shortest path from **e_Init** to **v_ClientStarted** has been colored green, meaning they have been traversed.
 
 GraphWalker has plenty of ways to cover your model, both exhaustively and effectively.   
 The full list of path generation methods can be seen in [[generators and stop conditions|Generators-and-stop-conditions]].  
