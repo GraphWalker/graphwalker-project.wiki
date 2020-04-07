@@ -10,8 +10,9 @@ And examples could look like this:
 
 [[img/LoginExtendedAllEdgesCovered.png|alt=All edges covered]]
 
-**a_star(reached_vertex(v_Browse))** - generate a shortest path through the model to the vertex "v_Browse"  
-<img src="http://graphwalker.github.io/images/LoginWithReached_v_Browse.png" alt="LoginWithReached_v_Browse">
+**a_star(reached_vertex(v_ClientStarted))** - generate a shortest path through the model to the vertex "v_Browse"  
+
+[[img/LoginExtendedAStar.png|alt=Shortest path]]
 
 GraphWalker has plenty of ways to cover your model, both exhaustively and effectively.   
 The full list of path generation methods can be seen in [[generators and stop conditions|Generators-and-stop-conditions]].  
