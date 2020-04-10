@@ -4,7 +4,7 @@ The GraphWalker player, will visualize your tests progress on a single web page.
 
 ## What you need to do in your test
 
-Add the GraphWalker Websocket Server to your test. There is an example in [PetClinic](https://github.com/GraphWalker/graphwalker-example/blob/master/java-petclinic/src/main/java/com/company/runners/WebSocketApplication.java)
+Add the GraphWalker Websocket Server to your test. There is an example in [PetClinic](https://github.com/GraphWalker/graphwalker-example/blob/6817b6d3c6c6314cba7d1a5a6aa38033acbe068e/java-petclinic/src/main/java/com/company/runners/WebSocketApplication.java#L24-L25)
 
 But in short, add the GraphWalker Websocket maven dependency to your test project:
 
