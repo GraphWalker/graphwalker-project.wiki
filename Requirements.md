@@ -23,3 +23,5 @@ Assume that there are requirements for a system under test, and that there is a 
 To explain requirements, let's look at the [[Amazon Shopping Cart example|Amazon-Shopping-Cart]]. To the left there is a requirement document describing some feature. Click on it to have a look.
 
 In GraphWalker Studio, we enter references into the model from the requirement document, so we know what requirements we cover.
+
+[[/img/RequirementsUC01.gif]]
