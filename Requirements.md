@@ -24,4 +24,8 @@ To explain requirements, let's look at the [[Amazon Shopping Cart example|Amazon
 
 In GraphWalker Studio, we enter references into the model from the requirement document, so we know what requirements we cover.
 
+In the animation below, when each vertex is selected, the Requirement field to the left is updated.
+
+Let's have a look at the last vertex named **v_ShoppingCart**. The requirement attached to it is called **UC01 2.3**, which is a reference to the requirement document `2.3 Results`. Meaning, that in the model, the vertex **v_ShoppingCart** is the part of the test that will verify that specific requirement.
+
 [[/img/RequirementsUC01.gif]]
