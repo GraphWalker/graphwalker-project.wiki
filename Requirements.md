@@ -14,7 +14,7 @@ Options
 
 ## More about requirements
 
-Assume that there are requirements for a system under test, and that there is a need to track what requirements are covered by tests, and what requirements were verified during an execution of a test. GraphWalker let's you add traceability by entering into a model, where specific requirements are to be verified.
+Assume that there are requirements for a system under test, and there is a need to track what requirements are covered by tests, and what requirements were verified during an execution of a test. GraphWalker let's you add traceability by entering into a model, where specific requirements are to be verified.
 
 ### Amazon shopping Cart example
 
@@ -29,3 +29,13 @@ In the animation below, when each vertex is selected, the Requirement field to t
 Let's have a look at the last vertex named **v_ShoppingCart**. The requirement attached to it is called **UC01 2.3**, which is a reference to the requirement document `2.3 Results`. Meaning, that in the model, the vertex **v_ShoppingCart** is the part of the test that will verify that specific requirement.
 
 [[/img/RequirementsUC01.gif]]
+
+### Format of the requirement
+
+The requirement in GraphWalker, is a string that should uniquely reference some external requirement.
+
+GraphWalker accepts multiple requirements separated by commas. For example:
+
+```
+Some requirement 123, Antother requirement XFSGE
+```
