@@ -40,7 +40,7 @@ The test is designed using [yEd](http://www.yworks.com/en/products/yfiles/yed/).
 
 ## The test design
 
-<a download="UC01.pdf" href="http://graphwalker.github.io/content/resources/UC01.pdf"><img src="http://graphwalker.github.io/images/UC01_small.png" alt="PDFl" align="left"/></a>
+<a download="UC01.pdf" href="http://graphwalker.github.io/resources/UC01.pdf"><img src="http://graphwalker.github.io/images/UC01_small.png" alt="PDFl" align="left"/></a>
 
 The design of the test is based on an imaginary [Use Case document](/content/resources/UC01.pdf). In the model, there are some special tags in the vertices. They look like:<br>
 `REQTAG=UC01 2.2.1`<br>
