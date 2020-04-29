@@ -16,6 +16,33 @@ Options
 
 Assume that there are requirements for a system under test, and there is a need to track what requirements are covered by tests, and what requirements were verified during an execution of a test. GraphWalker let's you add traceability by entering into a model, where specific requirements are to be verified.
 
+The command above can be used to track requirement coverage of test models.
+
+When executing tests, GraphWalker can report on the actual coverage of the requirement. Below is an example from the [[Amazon Shopping Cart example|Amazon-Shopping-Cart]], when running:
+
+```terminal
+mvn graphwalker:test
+```
+
+Output on the terminal in the end of the test:
+```terminal
+  "requirementCoverage": 75,
+  "requirementsPassed": [
+    {
+      "modelName": "ShoppingCart",
+      "requirementKey": "UC01 2.2.3"
+    },
+    {
+      "modelName": "ShoppingCart",
+      "requirementKey": "UC01 2.2.1"
+    },
+    {
+      "modelName": "ShoppingCart",
+      "requirementKey": "UC01 2.2.2"
+    }
+
+```
+
 ### Amazon shopping Cart example
 
 <a download="UC01.pdf" href="http://graphwalker.github.io/resources/UC01.pdf"><img src="http://graphwalker.github.io/images/UC01_small.png" alt="PDFl" align="left"/></a>
