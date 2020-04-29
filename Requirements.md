@@ -11,3 +11,15 @@ Options
 
   This option enables or disables the [[BLOCKED|Creating a model using yEd#keywords]] feature. When `-b true` GraphWalker will filter out elements in models with the keyword BLOCKED. When `-b false` GraphWalker will not filter out any elements in models with the keyword BLOCKED. <br>
   Default is true.
+
+## More about requirements
+
+Assume that there are requirements for a system under test, and that there is a need to track what requirements are covered by tests, and what requirements were verified during an execution of a test. GraphWalker let's you add traceability by entering into a model, where specific requirements are to be verified.
+
+### Amazon shopping Cart example
+
+<a download="UC01.pdf" href="http://graphwalker.github.io/resources/UC01.pdf"><img src="http://graphwalker.github.io/images/UC01_small.png" alt="PDFl" align="left"/></a>
+
+To explain requirements, let's look at the [[Amazon Shopping Cart example|Amazon-Shopping-Cart]]. To the left there is a requirement document describing some feature. Click on it to have a look.
+
+In GraphWalker Studio, we enter references into the model from the requirement document, so we know what requirements we cover.
