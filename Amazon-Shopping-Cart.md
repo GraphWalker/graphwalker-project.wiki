@@ -42,7 +42,7 @@ The test is designed using [yEd](http://www.yworks.com/en/products/yfiles/yed/).
 
 <a download="UC01.pdf" href="http://graphwalker.github.io/resources/UC01.pdf"><img src="http://graphwalker.github.io/images/UC01_small.png" alt="PDFl" align="left"/></a>
 
-The design of the test is based on an imaginary [Use Case document](/resources/UC01.pdf). In the model, there are some special tags in the vertices. They look like:<br>
+The design of the test is based on an imaginary [Use Case document](http://graphwalker.github.io/resources/UC01.pdf). In the model, there are some special tags in the vertices. They look like:<br>
 `REQTAG=UC01 2.2.1`<br>
 The meaning of that keyword is to help you track what requirement is verified at that specific vertex. So if you open the Use Case document, you can verify for yourself that the test covers the requirements Use Case.
 
