@@ -14,7 +14,7 @@ Options
 
 ## More about requirements
 
-Assume that there are requirements for a system under test, and there is a need to track what requirements are covered by tests, and what requirements were verified during an execution of a test. GraphWalker let's you add traceability by entering into a model, where specific requirements are to be verified.
+Assume that there are requirements for a system under test, and there is a need to track what requirements are covered by tests, and what requirements were verified during an execution of a test. GraphWalker let's you add **traceability** by entering into a model, where specific requirements are to be verified.
 
 The command above can be used to track requirement coverage of test models.
 
