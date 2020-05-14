@@ -5,8 +5,8 @@ The Websocket message command `setData` is used to run javascript for the curren
 
 ```json
 {
-  command:"setData",
-  action: "some_data = 1425; some_other_data = 3.14;"
+  "command":"setData",
+  "action": "some_data = 1425; some_other_data = 3.14;"
 }
 ```
 
