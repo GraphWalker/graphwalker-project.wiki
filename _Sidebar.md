@@ -39,6 +39,7 @@
     * [[getNext|Websocket:-getNext]]
     * [[hasNext|Websocket:-hasNext]]
     * [[getData|Websocket:-getData]]
+    * [[setData|Websocket:-setData]]
     * [[visitedElement|Websocket:-visitedElements]]
   * [[JSON file format|JSON-file-format]]
     * [[model|JSON-file-format:-model]]
