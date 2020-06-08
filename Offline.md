@@ -68,7 +68,7 @@ To get the element names only, run:<br>
 _The jq program is from here: [https://stedolan.github.io/jq/](https://stedolan.github.io/jq/)_ 
 
 ```console
-java -jar graphwalker-cli-4.2.0.jar offline -m Login.graphml "a_star(reached_vertex(v_Browse)) | jq -r '.currentElementName'"
+java -jar graphwalker-cli-4.2.0.jar offline -m Login.graphml "a_star(reached_vertex(v_Browse))" | jq -r '.currentElementName'
 e_Init
 v_ClientNotRunning
 e_StartClient
