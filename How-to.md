@@ -12,3 +12,5 @@ This will show how to create a boilerplate GraphWalker project using the maven a
 
 * [[How to use data in GraphWalker|Test-data-and-GraphWalker]]
 
+* [[How to seed your test|How-to-seed-your-test]]
+
