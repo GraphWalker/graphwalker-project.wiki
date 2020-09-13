@@ -19,7 +19,7 @@ cd graphwalker-example/c-sharp-websocket/SmallModel
 In a terminal, start GraphWalker as a Websocket service
 
 ```console
-java -jar graphwalker-cli-4.2.0.jar -d all online
+java -jar graphwalker-cli-4.3.0.jar -d all online
 ```
 
 In the folder of `graphwalker-example/c-sharp-websocket/SmallModel` build the C# project, on Linux:

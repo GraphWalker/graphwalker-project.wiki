@@ -22,7 +22,7 @@ Loading the Amazon shopping cart test to the REST service. All commands are done
 In a terminal, start the service:
 
 ```
-java -jar graphwalker-cli-4.2.0.jar --debug all online --service RESTFUL
+java -jar graphwalker-cli-4.3.0.jar --debug all online --service RESTFUL
 ```
 
 In some other terminal, assuming we have a file ShoppingCart.json containing:

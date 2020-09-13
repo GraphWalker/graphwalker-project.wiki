@@ -10,10 +10,10 @@ $ mvn graphwalker:watch
 [INFO] Scanning for projects...
 [INFO] 
 [INFO] --------------< org.graphwalker.example:java-prestashop >---------------
-[INFO] Building GraphWalker PrestaShop Example 4.2.0
+[INFO] Building GraphWalker PrestaShop Example 4.3.0
 [INFO] --------------------------------[ jar ]---------------------------------
 [INFO] 
-[INFO] --- graphwalker-maven-plugin:4.2.0:watch (default-cli) @ java-prestashop ---
+[INFO] --- graphwalker-maven-plugin:4.3.0:watch (default-cli) @ java-prestashop ---
 [INFO] Watching: /home/krikar/dev/mbt/graphwalker/graphwalker-example/java-prestashop/src/main/resources
 [INFO] Watching: /home/krikar/dev/mbt/graphwalker/graphwalker-example/java-prestashop/src/main/resources/images
 [INFO] Watching: /home/krikar/dev/mbt/graphwalker/graphwalker-example/java-prestashop/src/main/resources/com

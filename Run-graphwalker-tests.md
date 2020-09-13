@@ -10,16 +10,16 @@ $ mvn graphwalker:test
 [INFO] Scanning for projects...
 [INFO] 
 [INFO] --------------< org.graphwalker.example:java-prestashop >---------------
-[INFO] Building GraphWalker PrestaShop Example 4.2.0
+[INFO] Building GraphWalker PrestaShop Example 4.3.0
 [INFO] --------------------------------[ jar ]---------------------------------
 [INFO] 
-[INFO] >>> graphwalker-maven-plugin:4.2.0:test (default-cli) > [graphwalker]test-compile @ java-prestashop >>>
+[INFO] >>> graphwalker-maven-plugin:4.3.0:test (default-cli) > [graphwalker]test-compile @ java-prestashop >>>
 [INFO] 
-[INFO] --- graphwalker-maven-plugin:4.2.0:generate-sources (generate-sources) @ java-prestashop ---
+[INFO] --- graphwalker-maven-plugin:4.3.0:generate-sources (generate-sources) @ java-prestashop ---
 [INFO] 
-[INFO] --- graphwalker-maven-plugin:4.2.0:validate-models (default-cli) @ java-prestashop ---
+[INFO] --- graphwalker-maven-plugin:4.3.0:validate-models (default-cli) @ java-prestashop ---
 [INFO] 
-[INFO] --- graphwalker-maven-plugin:4.2.0:generate-sources (default-cli) @ java-prestashop ---
+[INFO] --- graphwalker-maven-plugin:4.3.0:generate-sources (default-cli) @ java-prestashop ---
 [INFO] 
 [INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ java-prestashop ---
 [INFO] Using 'UTF-8' encoding to copy filtered resources.
@@ -28,9 +28,9 @@ $ mvn graphwalker:test
 [INFO] --- maven-compiler-plugin:3.8.0:compile (default-compile) @ java-prestashop ---
 [INFO] Nothing to compile - all classes are up to date
 [INFO] 
-[INFO] --- graphwalker-maven-plugin:4.2.0:validate-test-models (default-cli) @ java-prestashop ---
+[INFO] --- graphwalker-maven-plugin:4.3.0:validate-test-models (default-cli) @ java-prestashop ---
 [INFO] 
-[INFO] --- graphwalker-maven-plugin:4.2.0:generate-test-sources (default-cli) @ java-prestashop ---
+[INFO] --- graphwalker-maven-plugin:4.3.0:generate-test-sources (default-cli) @ java-prestashop ---
 [INFO] 
 [INFO] --- maven-resources-plugin:2.6:testResources (default-testResources) @ java-prestashop ---
 [INFO] Using 'UTF-8' encoding to copy filtered resources.
@@ -39,16 +39,16 @@ $ mvn graphwalker:test
 [INFO] --- maven-compiler-plugin:3.8.0:testCompile (default-testCompile) @ java-prestashop ---
 [INFO] Nothing to compile - all classes are up to date
 [INFO] 
-[INFO] <<< graphwalker-maven-plugin:4.2.0:test (default-cli) < [graphwalker]test-compile @ java-prestashop <<<
+[INFO] <<< graphwalker-maven-plugin:4.3.0:test (default-cli) < [graphwalker]test-compile @ java-prestashop <<<
 [INFO] 
 [INFO] 
-[INFO] --- graphwalker-maven-plugin:4.2.0:test (default-cli) @ java-prestashop ---
+[INFO] --- graphwalker-maven-plugin:4.3.0:test (default-cli) @ java-prestashop ---
 [INFO] ------------------------------------------------------------------------
 [INFO]   _____             _   _ _ _     _ _                                   
 [INFO]  |   __|___ ___ ___| |_| | | |___| | |_ ___ ___                         
 [INFO]  |  |  |  _| .'| . |   | | | | .'| | '_| -_|  _|                        
 [INFO]  |_____|_| |__,|  _|_|_|_____|__,|_|_,_|___|_|                          
-[INFO]                |_|         (4.2.0)                            
+[INFO]                |_|         (4.3.0)                            
 [INFO] ------------------------------------------------------------------------
 :
 :

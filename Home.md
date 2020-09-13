@@ -29,7 +29,7 @@ To start creating models, the tool **GraphWalker Studio** is used. [[Find out ho
 ## Download it
 
 Either [download the standalone jar file](http://graphwalker.github.io#download), or include GraphWalker in your Java project. 
-Use the latest version **4.2.0**.
+Use the latest version **4.3.0**.
 
 In your Maven project, add this to your pom.xml file:
 
@@ -37,7 +37,7 @@ In your Maven project, add this to your pom.xml file:
 <dependency>
    <groupId>org.graphwalker</groupId>
    <artifactId>graphwalker-core</artifactId>
-   <version>4.2.0</version>
+   <version>4.3.0</version>
 </dependency>
 ```
 
