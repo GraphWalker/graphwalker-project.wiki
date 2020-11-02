@@ -43,6 +43,6 @@ The complete model could look something like this:
 
 ### Verifying the correctness of the model
 
-To verifying the model press the play button, and see if the traversing of th model is as expected.
+To verifying the model press the play button, and see if the traversing of th model is as expected. The model file can be downloaded from [here](https://raw.githubusercontent.com/GraphWalker/graphwalker-project/master/graphwalker-studio/src/test/resources/json/Login.json).
 
 [[/img/VerifyingLoginExtended.gif|alt=Verifying extended model]]
