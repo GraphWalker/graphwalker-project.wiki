@@ -28,4 +28,4 @@ In your java code, you can set the seed:
 SingletonRandomGenerator.setSeed(1349327921);
 ```
 
-See also: [MultipleContextTest.java#54](https://github.com/GraphWalker/graphwalker-project/blob/ce503ef09653ab43f9ce9b20931294b209d91858/graphwalker-core/src/test/java/org/graphwalker/core/machine/MultipleContextTest.java#L54)
+See also: [MultipleContextTest.java#54](https://github.com/GraphWalker/graphwalker-project/blob/ce503ef09653ab43f9ce9b20931294b209d91858/graphwalker-core/src/test/java/org/graphwalker/core/machine/MultipleContextTest.java#L54) for an example.
