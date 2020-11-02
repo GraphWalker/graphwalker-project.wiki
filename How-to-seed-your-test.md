@@ -22,8 +22,10 @@ See also  [[JSON file format|JSON-file-format]]
 
 ## Java API
 
-In your java code, you can set the seed by calling teh code below:
+In your java code, you can set the seed:
 
 ```java
 SingletonRandomGenerator.setSeed(1349327921);
 ```
+
+See also: [MultipleContextTest.java#54](https://github.com/GraphWalker/graphwalker-project/blob/ce503ef09653ab43f9ce9b20931294b209d91858/graphwalker-core/src/test/java/org/graphwalker/core/machine/MultipleContextTest.java#L54)
