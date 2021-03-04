@@ -7,7 +7,7 @@ This is how you seed your test:
 Running GraphWalker from a terminal, you add the option `--seed` with a number, like:
 
 ```terminal
-java -jar graphwalker-cli-4.3.0.jar offline --seed 123456 -g test.json
+java -jar graphwalker-cli-4.3.1.jar offline --seed 123456 -g test.json
 ```
 
 ## Model file

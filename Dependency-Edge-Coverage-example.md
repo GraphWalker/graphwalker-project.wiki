@@ -73,7 +73,7 @@ cd graphwalker-example/c-sharp-websocket/SmallModel
 In a terminal, start GraphWalker as a REST service:
 
 ```console
-java -jar graphwalker-cli-4.3.0.jar -d all online --service RESTFUL
+java -jar graphwalker-cli-4.3.1.jar -d all online --service RESTFUL
 
 ```
 
