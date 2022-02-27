@@ -10,11 +10,6 @@ Please note that the `"GENERATOR(STOP_CONDITION)"` should be enclosed within dou
 
 Options
 
-* `--json`, `-j`
-  
-  Returns data formatted as json.<br>
-  Default is true.
-
 * `--model`, `-m`
 
   The model, as a graphml file, followed by generator with stop condition.<br>
