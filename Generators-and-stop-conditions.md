@@ -22,6 +22,36 @@ Tries to run the shortest path through a model, but in a fast way. This is how t
 4. When reaching the selected edge in step 1, start all over, repeating steps 1-4.
 5. The algorithm works well for very large models, and generates reasonably short sequences. The downside is when used in conjunction with [EFSM], the algorithm can choose a path which is blocked by a guard.
 
+### predefined_path( predefined_path )
+
+Enables the user to define an edge sequence that GraphWalker will use when executing.
+Currently a predefined path can only be specified in the GraphWalker JSON file.
+
+## Graph input format
+
+To define an edge sequence, the model has to contain an array element called *predefinedPathEdgeIds* containing the edge IDs in the sequence.
+
+The generator and stop condition has to be specified in the *generator* element.
+
+Example:
+
+```JSON
+{
+    "models": [
+        {
+            "generator": "predefined_path(predefined_path)",
+            ...
+            "edges": [
+                { "id": "e0", ... },
+                { "id": "e1", ... },
+                { "id": "e2", ... }
+            ],
+            "predefinedPathEdgeIds": [ "e0", "e1", "e2", "e0" ]
+        }
+    ]
+}
+```
+
 ### a_star( a stop condition that names a vertex or an edge )
 
 Will generate the shortest path to a specific vertex or edge.
