@@ -37,7 +37,7 @@ In your Maven project, add this to your pom.xml file:
 <dependency>
    <groupId>org.graphwalker</groupId>
    <artifactId>graphwalker-core</artifactId>
-   <version>4.3.1</version>
+   <version>4.3.2</version>
 </dependency>
 ```
 
