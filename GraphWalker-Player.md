@@ -12,7 +12,7 @@ But in short, add the GraphWalker Websocket maven dependency to your test projec
 <dependency>
    <groupId>org.graphwalker</groupId>
    <artifactId>graphwalker-websocket</artifactId>
-   <version>4.1.0</version>
+   <version>4.3.2</version>
 </dependency>
 ```
 
@@ -30,11 +30,7 @@ public static void main(String[] args) throws IOException, InterruptedException 
     server.start();
 
     Result result = executor.execute(true);
-    if (result.hasErrors()) {
-        for (String error : result.getErrors()) {
-            System.out.println(error);
-        }
-    }
+    result.getErrors().forEach(System.out::println);
     System.out.println("Done: [" + result.getResults().toString(2) + "]");
 }
 ```
