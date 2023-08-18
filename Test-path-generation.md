@@ -12,7 +12,7 @@ And examples could look like this:
 
 In the model above, all elements are colored green because GraphWalker has traversed them all.
 
-**a_star(reached_vertex(v_ClientStarted))** - generate a shortest path through the model to the vertex "v_Browse"  
+**a_star(reached_vertex(v_ClientStarted))** - generate a shortest path through the model to the vertex "v_ClientStarted"  
 
 [[img/LoginExtendedAStar.png|alt=Shortest path]]
 
